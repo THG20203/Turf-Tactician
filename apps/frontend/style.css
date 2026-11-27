@@ -61,6 +61,31 @@ select {
   );
 }
 
+.concourse-poll-front {
+  position: absolute;
+  height: 49%;
+  bottom: 17%;
+  width: 4.5%;
+  background-color: lightgrey;
+  left: 18%;
+}
+
+.concourse-poll-side {
+  position: absolute;
+  left: 22.5%;
+  width: 1%;
+  height: 49%;
+  background-color: red;
+  bottom: 17%;
+  clip-path: shape(
+    from 0% 0%,
+    line to 100% 2%,
+    line to 100% 99%,
+    line to 0% 100%,
+    close
+  );
+}
+
 .concourse-floor {
   position: absolute;
   bottom: 0;
