@@ -55,7 +55,7 @@ select {
   background-color: blue;
 }
 
-.right-post-side {
+.concourse-right-post-side {
   position: absolute;
   right: 31%;
   width: 2%;
@@ -71,7 +71,7 @@ select {
   );
 }
 
-.right-post-front {
+.concourse-right-post-front {
   position: absolute;
   right: 30%;
   width: 1%;
@@ -80,7 +80,7 @@ select {
   bottom: 17%;
 }
 
-.right-wall {
+.concourse-right-wall {
   position: absolute;
   right: 0;
   bottom: 10%;
