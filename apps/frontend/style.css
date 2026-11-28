@@ -201,25 +201,36 @@ select {
 
 /* Select the light inside the maroon strut */
 .concourse-right-wall-strut-side-top-light {
-  /* Position relative to the positioned parent (maroon strut) */
+  /* Position relative to the maroon parent strut */
   position: absolute;
-  /* Touch the right-hand edge of the parent */
-  right: 0%;
-  /* Touch the top edge of the parent */
+
+  /* Align with the right edge of the parent */
+  right: 0;
+
+  /* Align with the top edge of the parent */
   top: 0;
-  /* Take up 35% of the parent's total width */
-  width: 35%;
-  /* Take up 25% of the parent's total height */
-  height: 25%;
+
+  /* Use the full width of the parent */
+  width: 100%;
+
+  /* Use the full height of the parent */
+  height: 100%;
+
   /* Give the light a warm, off-white colour */
   background-color: rgb(255, 245, 210);
-  /* Cut the rectangular div into a custom shape */
+
+  /* Cut the div into a diagonal light with a rounded end */
   clip-path: shape(
-    /* Start at the top-left corner */ from 0% 0%,
-    /* Draw horizontally right to the top-right corner */ line to 100% 0%,
-    /* Draw vertically down to the bottom-right corner */ line to 100% 100%,
-    /* Draw horizontally left to the bottom-left corner */ line to 0% 100%,
-    /* Draw vertically up to the original starting point */ close
+    /* Start at the upper-left point of the light */ from 62% 12.2%,
+
+    /* Draw diagonally upwards to the upper-right point */ line to 100% 0%,
+
+    /* Draw vertically down to the lower-right point */ line to 100% 100%,
+
+    /* Curve around the left end, returning to the starting point */ curve to
+      62% 12.2% with 100% 20%,
+
+    /* Complete the shape */ close
   );
 }
 
