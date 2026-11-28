@@ -55,7 +55,7 @@ select {
   clip-path: shape(
     from 0% 0%,
     line to 100% 0%,
-    line to 100% 87%,
+    line to 100% 85%,
     line to 0% 100%,
     close
   );
@@ -137,15 +137,15 @@ select {
 .concourse-right-wall {
   position: absolute;
   right: 0;
-  bottom: 10%;
+  bottom: 0;
   background-color: black;
   width: 30%;
-  height: 70%;
+  height: 100%;
   clip-path: shape(
-    from 0% 20%,
-    line to 100% 0%,
-    line to 100% 100%,
-    line to 0% 90%,
+    from 0% 34%,
+    line to 100% 7.43%,
+    line to 100% 98.43%,
+    line to 0% 83%,
     close
   );
 }
@@ -153,15 +153,15 @@ select {
 .concourse-right-wall-strut-bottom {
   position: absolute;
   right: 0;
-  bottom: 66%;
+  top: 0;
   width: 30%;
-  height: 15%;
+  height: 100%;
   background-color: orange;
   clip-path: shape(
-    from 0% 98%,
-    line to 100% 0%,
-    line to 100% 10%,
-    line to 0% 100%,
+    from 0% 33.5%,
+    line to 100% 6.5%,
+    line to 100% 7.43%,
+    line to 0% 34%,
     close
   );
 }
@@ -169,15 +169,15 @@ select {
 .concourse-right-wall-strut-side {
   position: absolute;
   right: 0;
-  bottom: 66%;
+  top: 0;
   width: 30%;
-  height: 22%;
+  height: 100%;
   background-color: green;
   clip-path: shape(
-    from 0% 85%,
-    line to 100% 0%,
-    line to 100% 32%,
-    line to 0% 100%,
+    from 0% 32%,
+    line to 100% 3.71%,
+    line to 100% 6.5%,
+    line to 0% 33.5%,
     close
   );
 }
@@ -185,17 +185,20 @@ select {
 .concourse-right-wall-strut-side-top {
   position: absolute;
   right: 0;
-  bottom: 68%;
+  top: 0;
   width: 30%;
-  height: 20%;
+  height: 100%;
   background-color: rgb(128, 0, 0);
   clip-path: shape(
-    from 0% 93.65%,
-    line to 100% 0%,
-    line to 100% 12%,
-    line to 0% 100%,
+    from 0% 30.725%,
+    line to 100% 1.35%,
+    line to 100% 3.71%,
+    line to 0% 32%,
     close
   );
+}
+
+.concourse-right-wall-strut-side-top-light {
 }
 
 .concourse-curved-beam-top {
