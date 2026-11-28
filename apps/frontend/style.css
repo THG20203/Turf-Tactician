@@ -156,3 +156,35 @@ select {
     close
   );
 }
+
+.concourse-right-wall-strut-bottom {
+  position: absolute;
+  right: 0;
+  bottom: 66%;
+  width: 30%;
+  height: 15%;
+  background-color: orange;
+  clip-path: shape(
+    from 0% 98%,
+    line to 100% 0%,
+    line to 100% 10%,
+    line to 0% 100%,
+    close
+  );
+}
+
+.concourse-right-wall-strut-side {
+  position: absolute;
+  right: 0;
+  bottom: 66%;
+  width: 30%;
+  height: 22%;
+  background-color: green;
+  clip-path: shape(
+    from 0% 85%,
+    line to 100% 0%,
+    line to 100% 32%,
+    line to 0% 99%,
+    close
+  );
+}
