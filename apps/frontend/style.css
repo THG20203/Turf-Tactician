@@ -177,9 +177,33 @@ select {
     from 0% 85%,
     line to 100% 0%,
     line to 100% 32%,
-    line to 0% 99%,
+    line to 0% 100%,
     close
   );
+}
+
+.concourse-right-wall-strut-side-top {
+  position: absolute;
+  right: 0;
+  bottom: 68%;
+  width: 30%;
+  height: 20%;
+  background-color: rgb(128, 0, 0);
+  clip-path: shape(
+    from 0% 93.65%,
+    line to 100% 0%,
+    line to 100% 12%,
+    line to 0% 100%,
+    close
+  );
+}
+
+.concourse-curved-beam-top {
+  position: absolute;
+  background-color: rgb(202, 197, 223);
+  width: 70%;
+  height: 2%;
+  top: 30.725%;
 }
 
 .concourse-curved-beam {
