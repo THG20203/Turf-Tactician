@@ -72,8 +72,8 @@ select {
   position: absolute;
   background-color: rgb(127, 103, 224);
   width: 70%;
-  height: 3%;
-  top: 32%;
+  height: 2%;
+  top: 34%;
   clip-path: shape(
     from 0% 0%,
     line to 100% 2%,
