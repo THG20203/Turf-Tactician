@@ -219,18 +219,24 @@ select {
   /* Give the light a warm, off-white colour */
   background-color: rgb(255, 245, 210);
 
-  /* Cut the div into a diagonal light with a rounded end */
+  /* Cut the div into a custom shape */
   clip-path: shape(
-    /* Start at the upper-left point of the light */ from 62% 12.2%,
+    /* Start 62% across and 12.2% down the box */ from 62% 12.2%,
 
-    /* Draw diagonally upwards to the upper-right point */ line to 100% 0%,
+    /* Draw diagonally upwards to the top-right corner */ line to 100% 0%,
 
-    /* Draw vertically down to the lower-right point */ line to 100% 100%,
+    /* Draw straight down to the bottom-right corner */ line to 100% 100%,
 
-    /* Curve around the left end, returning to the starting point */ curve to
-      62% 12.2% with 100% 20%,
+    /* Draw a curved line from the bottom-right corner
+     back to the original starting point.
 
-    /* Complete the shape */ close
+     62% 12.2% = WHERE the curve finishes.
+     100% 20% = the point that PULLS the curve towards it.
+
+     The curve does not have to touch this pulling point. */
+    curve to 62% 12.2% with 100% 20%,
+
+    /* Finish and seal the shape */ close
   );
 }
 
