@@ -188,3 +188,19 @@ select {
     close
   );
 }
+
+.concourse-curved-beam {
+  position: absolute;
+  background-color: rgb(46, 11, 184);
+  width: 70%;
+  height: 4.1%;
+  top: 30%;
+  clip-path: shape(
+    from 0% 0%,
+    line to 95% 0%,
+    curve to 100% 25% with 100% 0%,
+    line to 100% 100%,
+    line to 0% 100%,
+    close
+  );
+}
