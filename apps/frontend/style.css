@@ -219,7 +219,6 @@ select {
   /* Give the light a warm, off-white colour */
   background-color: rgb(255, 245, 210);
 
-  /* Cut the div into a custom shape */
   clip-path: shape(
     /* Start 62% across and 12.2% down the box */ from 62% 12.2%,
 
@@ -227,14 +226,15 @@ select {
 
     /* Draw straight down to the bottom-right corner */ line to 100% 100%,
 
-    /* Draw a curved line from the bottom-right corner
-     back to the original starting point.
+    /* Draw a curved line back to the original starting point.
 
-     62% 12.2% = WHERE the curve finishes.
-     100% 20% = the point that PULLS the curve towards it.
+   62% 12.2% = where the curve finishes.
 
-     The curve does not have to touch this pulling point. */
-    curve to 62% 12.2% with 100% 20%,
+   80% 15% = pull the curve towards a point
+   slightly further left, at the same height.
+
+   This creates an outward bend towards the left. */
+    curve to 62% 12.2% with 80% 15%,
 
     /* Finish and seal the shape */ close
   );
