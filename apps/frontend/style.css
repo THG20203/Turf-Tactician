@@ -264,6 +264,38 @@ select {
   );
 }
 
+.concourse-left-ceiling-beam-bottom {
+  position: absolute;
+  background-color: rgb(70, 50, 148);
+  width: 40%;
+  height: 25%;
+  top: 0;
+  left: 12%;
+  clip-path: shape(
+    from 0% 0%,
+    line to 20% 0%,
+    line to 50% 100%,
+    line to 40% 100%,
+    close
+  );
+}
+
+.concourse-left-ceiling-beam-side {
+  position: absolute;
+  background-color: rgb(150, 137, 205);
+  width: 21.8%;
+  height: 25%;
+  top: 0;
+  left: 20%;
+  clip-path: shape(
+    from 0% 0%,
+    line to 15% 0%,
+    line to 55% 95%,
+    line to 55% 100%,
+    close
+  );
+}
+
 .concourse-right-ceiling-beam-bottom {
   position: absolute;
   background-color: rgb(31, 10, 117);
