@@ -80,7 +80,7 @@ select {
     linear-gradient(
       to bottom,
       rgba(0, 0, 0, 0.65) 0%,
-      transparent 7%,
+      transparent 15%,
       transparent 96%,
       rgba(0, 0, 0, 0.35) 100%
     ),
