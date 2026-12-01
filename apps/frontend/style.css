@@ -70,15 +70,15 @@ select {
   inset: -60% -60% -60% 0;
   /* smaller perspective value more perspective. rotating on the Y axis -> 
   positive value, right edge moves away from you */
-  transform: perspective(8rem) rotateY(10deg);
+  transform: perspective(7rem) rotateY(10deg);
   transform-origin: left center;
   background:
     linear-gradient(to right, rgb(0 0 0 / 55%), rgba(110, 110, 110, 0.15)),
     repeating-linear-gradient(
       to bottom,
-      red 0 1px,
-      yellow 1px 2rem,
-      blue 2rem 2.1rem
+      rgb(165, 165, 165, 0.2) 0 0.1rem,
+      rgb(42, 42, 40) 0.1rem 2rem,
+      rgb(13, 13, 13, 0.9) 2rem 2.1rem
     );
 }
 
