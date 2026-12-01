@@ -443,9 +443,9 @@ select {
     ),
     repeating-linear-gradient(
       to bottom,
-      rgb(165, 165, 165, 0.6) 0 0.1rem,
-      rgb(65, 65, 65, 0.6) 0.1rem 2rem,
-      rgb(13, 13, 13, 0.6) 2rem 2.1rem
+      rgb(165, 165, 165, 0.55) 0 0.05rem,
+      rgb(65, 65, 65, 0.55) 0.05rem 2rem,
+      rgb(13, 13, 13, 0.55) 2rem 2.1rem
     ),
     linear-gradient(
       to bottom,
