@@ -62,6 +62,22 @@ select {
   );
 }
 
+.concourse-left-wall::before {
+  content: "";
+  position: absolute;
+  inset: -60% -60% -60% 0;
+  transform: perspective(8rem);
+  transform-origin: left center;
+  background:
+    linear-gradient(to right, #000, #007),
+    repeating-linear-gradient(
+      to bottom,
+      red 0 1px,
+      yellow 1px 20px,
+      blue 20px 21px
+    );
+}
+
 .concourse-ceiling {
   position: absolute;
   height: 35%;
