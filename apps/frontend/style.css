@@ -48,51 +48,6 @@ select {
   overflow: hidden;
 }
 
-.concourse-left-wall {
-  position: absolute;
-  width: 15%;
-  height: 100%;
-  background-color: gray;
-  clip-path: shape(
-    from 0% 0%,
-    line to 100% 0%,
-    line to 100% 85%,
-    line to 0% 100%,
-    close
-  );
-}
-
-.concourse-left-wall::before {
-  content: "";
-  position: absolute;
-  /* inset = make before element bigger than parent with negative percentages
-  - top, right, bottom, left */
-  inset: -60% -60% -60% 0;
-  /* smaller perspective value more perspective. rotating on the Y axis -> 
-  positive value, right edge moves away from you */
-  transform: perspective(7rem) rotateY(10deg);
-  transform-origin: left center;
-  background:
-    linear-gradient(
-      to right,
-      rgb(0 0 0 / 80%) 0%,
-      rgba(110, 110, 110, 0.15) 70%
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      rgb(165, 165, 165, 0.6) 0 0.1rem,
-      rgb(65, 65, 65, 0.6) 0.1rem 2rem,
-      rgb(13, 13, 13, 0.6) 2rem 2.1rem
-    ),
-    linear-gradient(
-      to bottom,
-      #8d7f6d 0 50%,
-      #a5c505 50% 51%,
-      #d4f531 51% 55%,
-      #242524 55% 100%
-    );
-}
-
 .concourse-ceiling {
   position: absolute;
   height: 35%;
@@ -375,4 +330,52 @@ select {
     line to 0% 90%,
     close
   );
+}
+
+.concourse-left-wall {
+  position: absolute;
+  width: 15%;
+  height: 100%;
+  background-color: gray;
+  clip-path: shape(
+    from 0% 0%,
+    line to 100% 0%,
+    line to 100% 85%,
+    line to 0% 100%,
+    close
+  );
+}
+
+.concourse-left-wall::before {
+  content: "";
+  position: absolute;
+  /* inset = make before element bigger than parent with negative percentages
+  - top, right, bottom, left */
+  inset: -60% -60% -60% 0;
+  /* smaller perspective value more perspective. rotating on the Y axis -> 
+  positive value, right edge moves away from you */
+  transform: perspective(7rem) rotateY(10deg);
+  transform-origin: left center;
+  background:
+    linear-gradient(
+      to right,
+      rgb(0 0 0 / 80%) 0%,
+      rgba(110, 110, 110, 0.15) 70%
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      rgb(165, 165, 165, 0.6) 0 0.1rem,
+      rgb(65, 65, 65, 0.6) 0.1rem 2rem,
+      rgb(13, 13, 13, 0.6) 2rem 2.1rem
+    ),
+    linear-gradient(
+      to bottom,
+      #8d7f6d 0 30%,
+      #a5c505 30% 31%,
+      #d4f531 31% 32%,
+      #8d7f6d 32% 50%,
+      #a5c505 50% 51%,
+      #d4f531 51% 55%,
+      #242524 55% 100%
+    );
 }
