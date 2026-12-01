@@ -73,7 +73,7 @@ select {
   transform: perspective(8rem) rotateY(10deg);
   transform-origin: left center;
   background:
-    linear-gradient(to right, rgb(0 0 0 / 25%), rgba(110, 110, 110, 0.15)),
+    linear-gradient(to right, rgb(0 0 0 / 55%), rgba(110, 110, 110, 0.15)),
     repeating-linear-gradient(
       to bottom,
       red 0 1px,
