@@ -68,8 +68,19 @@ select {
   height: 49%;
   bottom: 17%;
   width: 4.5%;
-  background-color: lightgrey;
   left: 18%;
+}
+
+.concourse-poll-front:before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    rgb(0 0 0 / 80%) 0%,
+    rgba(110, 110, 110, 0.15) 70%
+  );
 }
 
 .concourse-poll-side {
@@ -336,7 +347,6 @@ select {
   position: absolute;
   width: 15%;
   height: 100%;
-  background-color: gray;
   clip-path: shape(
     from 0% 0%,
     line to 100% 0%,
@@ -350,7 +360,7 @@ select {
   content: "";
   position: absolute;
   /* inset = make before element bigger than parent with negative percentages
-  - top, right, bottom, left */
+  - top, right, bottom, left. inset also gives you the width and height of before element */
   inset: -60% -60% -60% 0;
   /* smaller perspective value more perspective. rotating on the Y axis -> 
   positive value, right edge moves away from you */
