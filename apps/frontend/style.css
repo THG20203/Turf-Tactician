@@ -119,6 +119,25 @@ select {
     );
 }
 
+.concourse-poll-front:after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background:
+    repeating-linear-gradient(
+      to right,
+      rgba(25, 24, 24, 0.05) 0 10%,
+      transparent 11% 40%
+    ),
+    linear-gradient(
+      to right,
+      rgba(156, 156, 156, 0.01) 0% 70%,
+      rgba(85, 84, 84, 0.45) 80% 90%,
+      rgba(85, 84, 84, 0.85) 95% 100%
+    );
+}
+
 .concourse-right-post-front-sign {
 }
 
