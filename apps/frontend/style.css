@@ -392,8 +392,14 @@ select {
     ),
     linear-gradient(
       to right,
-      rgba(28, 28, 28, 0.6) 0%,
+      rgba(28, 28, 28, 0.3) 0%,
       rgba(93, 92, 92, 0.6) 100%
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(170, 170, 170, 0.9) 0 0.02rem,
+      transparent 0.02rem 0.08rem,
+      rgba(170, 170, 170, 0.9) 0.08rem 0.082rem
     );
 }
 
