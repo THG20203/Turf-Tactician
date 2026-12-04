@@ -403,6 +403,91 @@ select {
     );
 }
 
+.concourse-left-metal-box-detail {
+  position: absolute;
+  width: 18%;
+  height: 2%;
+  top: 32%;
+  background: linear-gradient(
+    to bottom,
+    rgba(50, 50, 50, 0.95) 0% 60%,
+    rgba(93, 93, 93, 0.95) 60% 65%,
+    rgba(122, 122, 122, 0.95) 70%,
+    rgba(103, 103, 103, 0.95) 100%
+  );
+}
+
+.concourse-left-metal-box-detail::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background:
+    repeating-linear-gradient(
+      to bottom right,
+      rgba(48, 47, 47, 0.5) 0 0.02rem,
+      transparent 0.02rem 0.05rem,
+      rgba(67, 67, 67, 0.5) 0.05rem 0.052rem
+    ),
+    linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
+}
+
+.concourse-left-metal-box-detail::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background:
+    repeating-linear-gradient(
+      to bottom left,
+      rgba(48, 47, 47, 0.5) 0 0.02rem,
+      transparent 0.02rem 0.07rem,
+      rgba(67, 67, 67, 0.5) 0.07rem 0.072rem
+    ),
+    linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
+}
+
+.concourse-left-black-wire {
+  position: absolute;
+  width: 5%;
+  height: 2%;
+  top: 32%;
+  left: 15.2%;
+  background-color: rgb(14, 14, 14);
+  clip-path: shape(
+    from 0% 0%,
+    line to 5% 0%,
+    curve to 97% 80% with 100% 0%,
+    line to 98% 100%,
+    line to 95% 100%,
+    curve to 0% 10% with 100% 0,
+    close
+  );
+}
+
+.concourse-left-black-wire-two {
+  position: absolute;
+  width: 0.15%;
+  transform: rotate(20deg);
+  height: 2%;
+  top: 32%;
+  left: 15.2%;
+  background-color: rgb(26, 26, 26);
+}
+
+.concourse-left-black-wire-corner {
+  position: absolute;
+  width: 1%;
+  height: 0.5%;
+  top: 32%;
+  left: 15%;
+  background: linear-gradient(
+    to right,
+    rgba(50, 50, 50, 0.9),
+    rgba(6, 6, 6, 0.9) 95% 100%
+  );
+}
+
 .concourse-bracing-arm-side {
   position: absolute;
   background-color: rgb(121, 121, 121);
