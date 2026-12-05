@@ -453,7 +453,7 @@ select {
   height: 2%;
   top: 32%;
   left: 15.2%;
-  background-color: rgb(14, 14, 14);
+  background-color: rgb(30, 30, 30);
   clip-path: shape(
     from 0% 0%,
     line to 5% 0%,
@@ -472,7 +472,7 @@ select {
   height: 2%;
   top: 32%;
   left: 15.2%;
-  background-color: rgb(26, 26, 26);
+  background-color: rgb(38, 38, 38);
 }
 
 .concourse-left-black-wire-corner {
@@ -483,8 +483,21 @@ select {
   left: 15%;
   background: linear-gradient(
     to right,
-    rgba(50, 50, 50, 0.9),
-    rgba(6, 6, 6, 0.9) 95% 100%
+    rgba(35, 35, 35, 0.9),
+    rgba(30, 30, 30, 0.9) 95% 100%
+  );
+}
+
+.concourse-left-post-top-section {
+  position: absolute;
+  width: 5%;
+  height: 2%;
+  top: 32%;
+  left: 18%;
+  background: linear-gradient(
+    to right,
+    rgba(16, 16, 16, 0.7),
+    rgba(30, 30, 30, 0.5) 15% 100%
   );
 }
 
@@ -536,6 +549,15 @@ select {
     line to 55% 100%,
     close
   );
+}
+
+.concourse-left-pipe-vertical {
+  position: absolute;
+  height: 49%;
+  bottom: 17%;
+  width: 0.7%;
+  left: 24%;
+  background: red;
 }
 
 .concourse-right-ceiling-beam-bottom {
