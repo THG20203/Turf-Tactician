@@ -29,18 +29,18 @@
       ),
       repeating-linear-gradient(
         to bottom,
-        rgba(58, 58, 58, 0.17) 0 0.05rem,
-        transparent 0.05rem 1.75rem
+        rgba(58, 58, 58, 0.17) 0 calc(var(--concourse-unit) * 0.05),
+        transparent calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 1.75)
       ),
       repeating-linear-gradient(
         to bottom,
-        rgba(58, 58, 58, 0.12) 0 0.05rem,
-        transparent 0.05rem 1.65rem
+        rgba(58, 58, 58, 0.12) 0 calc(var(--concourse-unit) * 0.05),
+        transparent calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 1.65)
       ),
       repeating-linear-gradient(
         to right,
-        rgba(58, 58, 58, 0.12) 0 0.05rem,
-        transparent 0.05rem 1.25rem
+        rgba(58, 58, 58, 0.12) 0 calc(var(--concourse-unit) * 0.05),
+        transparent calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 1.25)
       ),
       linear-gradient(
         to right,
@@ -129,18 +129,18 @@
       ),
       repeating-linear-gradient(
         to bottom,
-        rgba(58, 58, 58, 0.17) 0 0.05rem,
-        transparent 0.05rem 1.75rem
+        rgba(58, 58, 58, 0.17) 0 calc(var(--concourse-unit) * 0.05),
+        transparent calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 1.75)
       ),
       repeating-linear-gradient(
         to bottom,
-        rgba(58, 58, 58, 0.12) 0 0.05rem,
-        transparent 0.05rem 1.65rem
+        rgba(58, 58, 58, 0.12) 0 calc(var(--concourse-unit) * 0.05),
+        transparent calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 1.65)
       ),
       repeating-linear-gradient(
         to right,
-        rgba(58, 58, 58, 0.12) 0 0.05rem,
-        transparent 0.05rem 1.25rem
+        rgba(58, 58, 58, 0.12) 0 calc(var(--concourse-unit) * 0.05),
+        transparent calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 1.25)
       ),
       linear-gradient(to right, rgb(0 0 0 / 70%) 0%, rgba(53, 53, 53, 0.5) 80%),
       linear-gradient(

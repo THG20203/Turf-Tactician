@@ -20,3 +20,7 @@ Edit EJS partials and SCSS source, not generated CSS. The original `style.css` i
 ## Before merging
 
 Run `npm install` and commit the refreshed root `package-lock.json`, run `npm run build`, then `npm run dev` and compare the scene to the previous version at several viewport sizes. Dependencies, Sass compilation and browser rendering have not been executed in the connector environment.
+
+## Concourse rendering scale
+
+The stadium defines `--concourse-unit` in `scss/layout/_stadium.scss` to keep material texture spacing relative to viewport width rather than browser font size. The left-wall perspective is viewport-relative too. The unfinished left vertical pipe is temporarily hidden in `_fixtures.scss`; its geometry and markup remain available for later styling.

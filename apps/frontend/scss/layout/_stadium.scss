@@ -1,4 +1,7 @@
 .stadium {
+  // Scene texture scale follows the viewport, not the document font size.
+  // Tuned against the original 1920px-wide concourse reference.
+  --concourse-unit: 1.4vw;
   position: relative;
   height: 100vh;
   width: 100vw;
