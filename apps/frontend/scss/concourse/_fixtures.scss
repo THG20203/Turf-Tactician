@@ -24,8 +24,10 @@
       repeating-linear-gradient(
         to bottom right,
         rgba(48, 47, 47, 0.5) 0 calc(var(--concourse-unit) * 0.02),
-        transparent calc(var(--concourse-unit) * 0.02) calc(var(--concourse-unit) * 0.05),
-        rgba(67, 67, 67, 0.5) calc(var(--concourse-unit) * 0.05) calc(var(--concourse-unit) * 0.052)
+        transparent calc(var(--concourse-unit) * 0.02)
+          calc(var(--concourse-unit) * 0.05),
+        rgba(67, 67, 67, 0.5) calc(var(--concourse-unit) * 0.05)
+          calc(var(--concourse-unit) * 0.052)
       ),
       linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
   }
@@ -41,8 +43,10 @@
       repeating-linear-gradient(
         to bottom left,
         rgba(48, 47, 47, 0.5) 0 calc(var(--concourse-unit) * 0.02),
-        transparent calc(var(--concourse-unit) * 0.02) calc(var(--concourse-unit) * 0.07),
-        rgba(67, 67, 67, 0.5) calc(var(--concourse-unit) * 0.07) calc(var(--concourse-unit) * 0.072)
+        transparent calc(var(--concourse-unit) * 0.02)
+          calc(var(--concourse-unit) * 0.07),
+        rgba(67, 67, 67, 0.5) calc(var(--concourse-unit) * 0.07)
+          calc(var(--concourse-unit) * 0.072)
       ),
       linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
   }
@@ -50,8 +54,6 @@
 
 .concourse {
   &__vertical-pipe--left {
-    // Unfinished placeholder: reveal when the pipe is styled.
-    visibility: hidden;
     position: absolute;
     height: 49%;
     bottom: 17%;
