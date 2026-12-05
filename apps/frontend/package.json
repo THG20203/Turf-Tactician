@@ -3,15 +3,24 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "sass:build": "sass scss/main.scss css/main.css",
-    "sass:watch": "sass --watch scss/main.scss:css/main.css",
-    "build": "sass scss/main.scss css/main.css --style=compressed --no-source-map",
-    "serve": "browser-sync start --server --files \"*.html, css/*.css, *.js\" --no-open",
-    "dev": "npm run sass:build && concurrently -k \"npm run sass:watch\" \"npm run serve\""
+    "sass:build": "sass scss/main.scss public/css/main.css",
+    "sass:watch": "sass --watch scss/main.scss:public/css/main.css",
+    "build": "sass scss/main.scss public/css/main.css --style=compressed --no-source-map",
+    "start": "node server.js",
+    "server:watch": "node --watch server.js",
+    "serve": "browser-sync start --proxy http://localhost:3000 --files \"views/**/*.ejs, public/css/*.css, public/js/*.js\" --port 3001 --no-open",
+    "dev": "npm run sass:build && concurrently -k \"npm run sass:watch\" \"npm run server:watch\" \"npm run serve\""
   },
   "devDependencies": {
     "sass": "^1.89.2",
     "browser-sync": "^3.0.4",
     "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ejs": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
