@@ -7,9 +7,8 @@
     "sass:watch": "sass --watch scss/main.scss:public/css/main.css",
     "build": "sass scss/main.scss public/css/main.css --style=compressed --no-source-map",
     "start": "node server.js",
-    "server:watch": "node --watch server.js",
-    "serve": "browser-sync start --proxy http://localhost:3000 --files \"views/**/*.ejs, public/css/*.css, public/js/*.js\" --port 3001 --no-open",
-    "dev": "npm run sass:build && concurrently -k \"npm run sass:watch\" \"npm run server:watch\" \"npm run serve\""
+    "server:watch": "node --watch server.js --dev",
+    "dev": "npm run sass:build && concurrently -k \"npm run sass:watch\" \"npm run server:watch\""
   },
   "devDependencies": {
     "sass": "^1.89.2",
