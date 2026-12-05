@@ -59,6 +59,12 @@
     bottom: 17%;
     width: 0.7%;
     left: 24%;
-    background: red;
+    background: linear-gradient(
+      to right,
+      rgba(14, 14, 14, 0.9) 0 15%,
+      rgba(7, 7, 7, 0.6) 25% 35%,
+      rgba(232, 232, 232, 0.6) 40%,
+      rgba(7, 7, 7, 0.9) 60%
+    );
   }
 }
