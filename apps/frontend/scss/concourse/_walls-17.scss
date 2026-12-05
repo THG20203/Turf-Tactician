@@ -1,0 +1,50 @@
+.concourse {
+  &__wall--left {
+    position: absolute;
+    width: 15%;
+    height: 100%;
+    clip-path: shape(
+      from 0% 0%,
+      line to 100% 0%,
+      line to 100% 85%,
+      line to 0% 100%,
+      close
+    );
+  }
+}
+
+.concourse {
+  &__wall--left::before {
+    content: "";
+    position: absolute;
+    /* inset = make before element bigger than parent with negative percentages
+    - top, right, bottom, left. inset also gives you the width and height of before element */
+    inset: -60% -60% -60% 0;
+    /* smaller perspective value more perspective. rotating on the Y axis -> 
+    positive value, right edge moves away from you */
+    transform: perspective(7rem) rotateY(10deg);
+    transform-origin: left center;
+    background:
+      linear-gradient(
+        to right,
+        rgb(0 0 0 / 80%) 0%,
+        rgba(110, 110, 110, 0.15) 70%
+      ),
+      repeating-linear-gradient(
+        to bottom,
+        rgb(165, 165, 165, 0.55) 0 0.05rem,
+        rgb(65, 65, 65, 0.55) 0.05rem 1.8rem,
+        rgb(13, 13, 13, 0.55) 1.8rem 1.9rem
+      ),
+      linear-gradient(
+        to bottom,
+        #8d7f6d 0 30%,
+        #a5c505 30% 31%,
+        #d4f531 31% 32%,
+        #8d7f6d 32% 50%,
+        #a5c505 50% 51%,
+        #d4f531 51% 55%,
+        #242524 55% 100%
+      );
+  }
+}

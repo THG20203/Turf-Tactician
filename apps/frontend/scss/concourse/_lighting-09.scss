@@ -1,0 +1,42 @@
+/* Select the light inside the strut */
+.concourse {
+  &__strut-side-top-light--right {
+    /* Position relative to the parent strut */
+    position: absolute;
+
+    /* Align with the right edge of the parent */
+    right: 0;
+
+    /* Align with the top edge of the parent */
+    top: 0;
+
+    /* Use the full width of the parent */
+    width: 100%;
+
+    /* Use the full height of the parent */
+    height: 100%;
+
+    /* Give the light a warm, off-white colour */
+    background-color: rgb(255, 245, 210);
+
+    clip-path: shape(
+      /* Start 62% across and 12.2% down the box */ from 62% 12.2%,
+
+      /* Draw diagonally upwards to the top-right corner */ line to 100% 0%,
+
+      /* Draw straight down to the bottom-right corner */ line to 100% 100%,
+
+      /* Draw a curved line back to the original starting point.
+
+     62% 12.2% = where the curve finishes.
+
+     80% 15% = pull the curve towards a point
+     slightly further left, at the same height.
+
+     This creates an outward bend towards the left. */
+      curve to 62% 12.2% with 80% 15%,
+
+      /* Finish and seal the shape */ close
+    );
+  }
+}
