@@ -6,4 +6,4 @@ config.env
 /.env
 .env.local
 .env.*.local
-css/
+/public/css/

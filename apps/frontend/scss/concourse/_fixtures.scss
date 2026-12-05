@@ -47,3 +47,14 @@
       linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
   }
 }
+
+.concourse {
+  &__vertical-pipe--left {
+    position: absolute;
+    height: 49%;
+    bottom: 17%;
+    width: 0.7%;
+    left: 24%;
+    background: red;
+  }
+}
