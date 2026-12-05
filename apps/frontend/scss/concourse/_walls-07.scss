@@ -1,0 +1,17 @@
+.concourse {
+  &__wall--right {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background-color: black;
+    width: 30%;
+    height: 100%;
+    clip-path: shape(
+      from 0% 34%,
+      line to 100% 7.43%,
+      line to 100% 98.43%,
+      line to 0% 83%,
+      close
+    );
+  }
+}
