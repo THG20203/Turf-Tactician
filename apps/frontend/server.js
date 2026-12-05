@@ -3,7 +3,7 @@ const path = require('node:path');
 
 const app = express();
 const isDev = process.argv.includes('--dev');
-const port = Number(process.env.PORT || 4173);
+const port = Number(process.env.PORT || 3000);
 
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
@@ -20,7 +20,7 @@ const server = app.listen(port, '127.0.0.1', () => {
     bs.init({
       proxy: url,
       host: '127.0.0.1',
-      port: 4174,
+      port: 3001,
       ui: false,
       open: false,
       files: [

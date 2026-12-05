@@ -2,9 +2,9 @@
 
 ## Frontend development
 
-Requires Node.js 20 or newer. From the repository root, run `npm install`, then `npm run dev`. Express renders EJS at http://127.0.0.1:4173/; BrowserSync starts only after Express is listening and proxies it at http://127.0.0.1:4174/. Use port 4174 for live refresh, or port 4173 directly. If a port is already in use, stop the conflicting process; the server reports startup errors.
+Requires Node.js 20 or newer. From the repository root, run `npm install`, then `npm run dev`. Express renders EJS at http://127.0.0.1:3000/; BrowserSync starts only after Express is listening and proxies it at http://127.0.0.1:3001/. Open http://localhost:3000/ for the direct Express page, or http://localhost:3001/ for live refresh. On Windows, use `netstat -ano | findstr :3000` to identify an existing listener if startup fails with EADDRINUSE. If a port is already in use, stop the conflicting process; the server reports startup errors.
 
-Run `npm run build` for minified CSS, followed by `npm start` to serve the production build at http://127.0.0.1:4173/.
+Run `npm run build` for minified CSS, followed by `npm start` to serve the production build at http://127.0.0.1:3000/.
 
 ## Structure
 
