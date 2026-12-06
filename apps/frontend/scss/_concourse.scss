@@ -263,6 +263,8 @@
 .concourse {
   &__wall--left {
     position: absolute;
+    top: 0;
+    left: 0;
     width: 15%;
     height: 100%;
     clip-path: shape(
@@ -683,6 +685,8 @@
 // Light fixture
 .light-fixture {
   &--front {
+    position: absolute;
+    left: 0;
     width: 70%;
     height: 2%;
     top: 32%;
