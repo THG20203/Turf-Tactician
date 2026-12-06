@@ -854,6 +854,14 @@
       close
     );
   }
+  &__electric-box--pipe {
+    position: absolute;
+    width: 0.3%;
+    height: 14%;
+    top: 34%;
+    left: 20.5%;
+    background: red;
+  }
 }
 
 // Light fixture
