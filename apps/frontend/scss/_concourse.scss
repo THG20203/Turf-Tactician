@@ -681,15 +681,17 @@
     );
   }
 }
- 
+
 // Light fixture
 .light-fixture {
   &--front {
     position: absolute;
-    left: 0;
-    width: 70%;
+    left: 23%;
+    width: 1%;
     height: 2%;
     top: 32%;
-    background: red;
+    background: rgb(243, 246, 209);
+    border: 1px solid rgba(35, 35, 35, 0.9);
+    transform: scale(1.2);
   }
 }
