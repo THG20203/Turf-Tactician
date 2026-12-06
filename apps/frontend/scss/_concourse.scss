@@ -711,22 +711,26 @@
   }
 }
 
-.concourse__vertical-pipe--small-top {
-  position: absolute;
-  width: 0.1%;
-  height: 3.6%;
-  top: 32%;
-  left: 16%;
-  background: rgb(27, 26, 26);
+.concourse {
+  &__vertical-pipe--small-top {
+    position: absolute;
+    width: 0.1%;
+    height: 3.6%;
+    top: 32%;
+    left: 16%;
+    background: rgb(27, 26, 26);
+  }
 }
 
-.concourse__vertical-pipe--small-top-two {
-  position: absolute;
-  width: 0.1%;
-  height: 3.6%;
-  top: 32%;
-  left: 16%;
-  background: rgb(27, 26, 26);
+.concourse {
+  &__vertical-pipe--small-top-two {
+    position: absolute;
+    width: 0.15%;
+    height: 3.6%;
+    top: 32%;
+    left: 15%;
+    background: rgb(57, 56, 56);
+  }
 }
 
 .concourse {
