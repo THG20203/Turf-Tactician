@@ -659,6 +659,27 @@
     left: 22.75%;
     background: rgb(46, 46, 46);
   }
+  &__horizontal-pipe--left--lowest {
+    position: absolute;
+    width: 1.25%;
+    height: 0.5%;
+    top: 66%;
+    left: 22.75%;
+    background: linear-gradient(
+      to bottom,
+      rgb(46, 46, 46) 0% 30%,
+      rgba(105, 105, 105, 0.2) 40%,
+      rgb(46, 46, 46) 50%
+    );
+  }
+  &__horizontal-pipe--left--lowest-two {
+    position: absolute;
+    width: 1.25%;
+    height: 0.3%;
+    top: 67%;
+    left: 22.75%;
+    background: rgb(46, 46, 46);
+  }
 }
 
 .concourse {
