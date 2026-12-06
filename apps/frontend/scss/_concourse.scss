@@ -808,11 +808,17 @@
 .concourse {
   &__electric-box--front {
     position: absolute;
-    width: 1.5%;
+    width: 1.2%;
     height: 3%;
     top: 48%;
     left: 20%;
-    background-color: red;
+    background: linear-gradient(
+      to bottom,
+      rgb(176, 176, 176),
+      rgb(137, 137, 137)
+    );
+    border-radius: 0.1rem;
+    box-shadow: -1px 2px 1px rgb(55, 55, 55, 0.7);
   }
 }
 
