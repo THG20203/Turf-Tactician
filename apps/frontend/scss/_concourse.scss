@@ -860,7 +860,12 @@
     height: 14%;
     top: 34%;
     left: 20.5%;
-    background: red;
+    background: linear-gradient(
+      to right,
+      rgb(81, 81, 81, 0.2) 0 10%,
+      rgb(169, 167, 167) 20% 50%,
+      rgb(66, 66, 66) 70% 100%
+    );
   }
 }
 
