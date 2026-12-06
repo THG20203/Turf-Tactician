@@ -7,3 +7,4 @@ config.env
 .env.local
 .env.*.local
 /public/css/
+/css/
