@@ -587,28 +587,6 @@
 }
 
 .concourse {
-  &__bracing-arm-side {
-    position: absolute;
-    background-color: rgb(121, 121, 121);
-    width: 40%;
-    height: 4%;
-    top: 15%;
-    left: 0;
-  }
-}
-
-.concourse {
-  &__bracing-arm-bottom {
-    position: absolute;
-    background-color: rgb(44, 44, 44);
-    width: 40%;
-    height: 1%;
-    top: 18%;
-    left: 0;
-  }
-}
-
-.concourse {
   &__ceiling-beam-bottom--left {
     position: absolute;
     background-color: rgb(94, 94, 94);
