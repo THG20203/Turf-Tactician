@@ -776,6 +776,14 @@
           rgba(150, 150, 150, 0.9) 95%
         );
     }
+    &--middle {
+      position: absolute;
+      left: 24.75%;
+      width: 45.25%;
+      height: 0.6%;
+      top: 33.1%;
+      background: rgba(18, 18, 18, 0.8);
+    }
     &--three {
       position: absolute;
       left: 24.75%;
