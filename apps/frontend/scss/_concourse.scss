@@ -27,6 +27,18 @@
         transparent 25%
       ),
       radial-gradient(ellipse at 90% 10%, rgba(0, 0, 0, 0.5), transparent 40%);
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      background-image: repeating-linear-gradient(
+        transparent 0 0.05rem,
+        rgba(111, 111, 111, 0.2) 0.05rem 0.06rem,
+        transparent 0.06rem 0.07rem
+      );
+    }
   }
 }
 
