@@ -812,11 +812,12 @@
     height: 3%;
     top: 48%;
     left: 20%;
-    background: linear-gradient(
-      to bottom,
-      rgb(176, 176, 176),
-      rgb(137, 137, 137)
-    );
+    background:
+      radial-gradient(circle at 10% 10%, #505050 0.8px, transparent 1px),
+      radial-gradient(circle at 90% 10%, #505050 0.8px, transparent 1px),
+      radial-gradient(circle at 10% 90%, #505050 0.8px, transparent 1px),
+      radial-gradient(circle at 90% 90%, #505050 0.8px, transparent 1px),
+      linear-gradient(to bottom, rgb(176, 176, 176), rgb(137, 137, 137));
     border-radius: 0.1rem;
     box-shadow: -1px 1px 1px rgb(55, 55, 55, 0.7);
   }
