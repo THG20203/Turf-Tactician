@@ -718,7 +718,7 @@
     height: 3.6%;
     top: 32%;
     left: 16%;
-    background: rgb(27, 26, 26);
+    background: rgb(41, 41, 41);
   }
 }
 
@@ -802,6 +802,17 @@
       rgba(35, 35, 35, 0.9),
       rgba(30, 30, 30, 0.9) 95% 100%
     );
+  }
+}
+
+.concourse {
+  &__electric-box--front {
+    position: absolute;
+    width: 1.5%;
+    height: 3%;
+    top: 48%;
+    left: 20%;
+    background-color: red;
   }
 }
 
