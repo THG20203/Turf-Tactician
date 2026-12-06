@@ -1,11 +1,3 @@
 @use "base/reset";
 @use "layout/stadium";
-@use "concourse/ceiling";
-@use "concourse/pillars";
-@use "concourse/floor";
-@use "concourse/walls";
-@use "concourse/struts";
-@use "concourse/lighting";
-@use "concourse/beams";
-@use "concourse/fixtures";
-@use "concourse/wiring";
+@use "concourse";
