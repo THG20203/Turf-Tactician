@@ -701,6 +701,23 @@
     left: 22.75%;
     background: rgb(46, 46, 46);
   }
+  &__horizontal-pipe--left--final {
+    position: absolute;
+    width: 1.25%;
+    height: 0.3%;
+    top: 78%;
+    left: 22.75%;
+    background: rgb(24, 24, 24);
+  }
+}
+
+.concourse__vertical-pipe--small-top {
+  position: absolute;
+  width: 0.1%;
+  height: 3.6%;
+  top: 32%;
+  left: 16%;
+  background: rgb(27, 26, 26);
 }
 
 .concourse {
