@@ -823,6 +823,17 @@
       linear-gradient(to bottom, rgb(176, 176, 176), rgb(137, 137, 137));
     border-radius: 0.1rem;
     box-shadow: -1px 1px 1px rgb(55, 55, 55, 0.7);
+    &::after {
+      content: "";
+      position: absolute;
+      width: 30%;
+      height: 30%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgb(206, 176, 28);
+      clip-path: shape(from 50% 0%, line to 100% 100%, line to 0 100%, close);
+    }
   }
   &__electric-box--side {
     position: absolute;
