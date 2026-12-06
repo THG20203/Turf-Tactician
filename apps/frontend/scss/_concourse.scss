@@ -695,5 +695,15 @@
     transform: scale(1.2);
   }
   &--side {
+    position: absolute;
+    left: 24.1%;
+    height: 2.2%;
+    top: 31.8%;
+    width: 2%;
+    background: linear-gradient(
+      to right,
+      rgba(35, 35, 35, 0.9),
+      rgba(30, 30, 30, 0.9) 95% 100%
+    );
   }
 }
