@@ -818,7 +818,26 @@
       rgb(137, 137, 137)
     );
     border-radius: 0.1rem;
-    box-shadow: -1px 2px 1px rgb(55, 55, 55, 0.7);
+    box-shadow: -1px 1px 1px rgb(55, 55, 55, 0.7);
+  }
+  &__electric-box--side {
+    position: absolute;
+    width: 0.1%;
+    height: 3.05%;
+    top: 48%;
+    left: 21.2%;
+    background: linear-gradient(
+      to right,
+      rgba(35, 35, 35),
+      rgba(72, 72, 72, 0.8)
+    );
+    clip-path: shape(
+      from 0% 0%,
+      line to 100% 5%,
+      line to 100% 98%,
+      line to 0% 100%,
+      close
+    );
   }
 }
 
