@@ -744,6 +744,19 @@
     background: rgb(243, 246, 209);
     border: 1px solid rgba(35, 35, 35, 0.9);
     transform: scale(1.2);
+    &::before {
+      content: "";
+      position: absolute;
+      inset: -200%;
+      pointer-events: none;
+      background: radial-gradient(
+        ellipse at 50% 50%,
+        rgba(255, 245, 200, 0.45) 0%,
+        rgba(255, 245, 200, 0.3) 20%,
+        rgba(255, 245, 200, 0.08) 40%,
+        transparent 80%
+      );
+    }
   }
 
   &--side {
