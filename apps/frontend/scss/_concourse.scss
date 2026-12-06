@@ -4,7 +4,29 @@
     position: absolute;
     height: 35%;
     width: 100%;
-    background-color: rgb(101, 101, 101);
+    background-color: #787876;
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 0 25%,
+        rgba(61, 61, 61, 0.5) 25% 25.3%,
+        transparent 25.3% 55%,
+        rgba(61, 61, 61, 0.3) 55% 55.3%,
+        transparent 55.3%
+      ),
+      radial-gradient(ellipse at 15% 25%, rgba(0, 0, 0, 0.5), transparent 28%),
+      radial-gradient(
+        ellipse at 45% 15%,
+        rgba(160, 155, 140, 0.15),
+        transparent 35%
+      ),
+      radial-gradient(ellipse at 75% 65%, rgba(0, 0, 0, 0.5), transparent 30%),
+      radial-gradient(
+        ellipse at 30% 80%,
+        rgba(130, 125, 115, 0.2),
+        transparent 25%
+      ),
+      radial-gradient(ellipse at 90% 10%, rgba(0, 0, 0, 0.5), transparent 40%);
   }
 }
 
