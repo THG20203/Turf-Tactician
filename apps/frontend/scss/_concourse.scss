@@ -866,6 +866,67 @@
       rgb(169, 167, 167) 20% 50%,
       rgb(66, 66, 66) 70% 100%
     );
+    &--top {
+      position: absolute;
+      width: 0.3%;
+      height: 1%;
+      top: 34%;
+      left: 20.5%;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          rgb(81, 81, 81, 0.6) 0 10%,
+          rgb(169, 167, 167, 0.6) 15% 20%,
+          rgb(66, 66, 66, 0.6) 30% 70%
+        ),
+        linear-gradient(
+          to right,
+          rgb(81, 81, 81, 0.2) 0 10%,
+          rgb(169, 167, 167) 20% 50%,
+          rgb(66, 66, 66) 70% 100%
+        );
+    }
+    &--middle {
+      position: absolute;
+      width: 0.5%;
+      height: 1%;
+      top: 40%;
+      left: 20.36%;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          rgb(81, 81, 81, 0.2) 0 40%,
+          rgb(169, 167, 167, 0.6) 45% 50%,
+          rgb(66, 66, 66, 0.6) 90%
+        ),
+        linear-gradient(
+          to right,
+          rgb(81, 81, 81, 0.2) 0 10%,
+          rgb(169, 167, 167) 20% 50%,
+          rgb(66, 66, 66) 70% 100%
+        );
+    }
+    &--bottom {
+      position: absolute;
+      width: 0.5%;
+      height: 2%;
+      top: 46.8%;
+      left: 20.36%;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          rgb(81, 81, 81, 0.2) 0 10%,
+          rgb(169, 167, 167, 0.6) 15% 20%,
+          rgb(66, 66, 66, 0.6) 30% 40%,
+          rgb(169, 167, 167, 0.6) 45%
+        ),
+        linear-gradient(
+          to right,
+          rgb(81, 81, 81, 0.2) 0 10%,
+          rgb(169, 167, 167) 20% 50%,
+          rgb(66, 66, 66) 70% 100%
+        );
+    }
   }
 }
 
