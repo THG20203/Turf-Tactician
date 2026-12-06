@@ -754,6 +754,43 @@
         rgb(8, 8, 8, 0.4) 80% 92%,
         rgba(150, 150, 150, 0.9) 95%
       );
+    &--two {
+      position: absolute;
+      left: 24.75%;
+      width: 45.25%;
+      height: 0.6%;
+      top: 32.5%;
+      background:
+        repeating-linear-gradient(
+          to left,
+          rgb(8, 8, 8, 0.4) 0 0.1rem,
+          transparent 0.1rem 2.8rem,
+          rgb(179, 179, 179, 0.2) 2.8rem 2.9rem
+        ),
+        linear-gradient(
+          to bottom,
+          rgb(8, 8, 8) 0 10%,
+          rgba(241, 241, 241, 0.2) 30% 35%,
+          rgb(8, 8, 8) 60% 70%,
+          rgb(8, 8, 8, 0.4) 80% 92%,
+          rgba(150, 150, 150, 0.9) 95%
+        );
+    }
+    &--three {
+      position: absolute;
+      left: 24.75%;
+      width: 45.25%;
+      height: 0.6%;
+      top: 33.4%;
+      background: linear-gradient(
+        to bottom,
+        rgba(99, 99, 99, 0.8) 0 10%,
+        rgba(241, 241, 241, 0.2) 30% 35%,
+        rgba(46, 46, 46, 0.9) 60% 70%,
+        rgb(8, 8, 8, 0.8) 80% 92%,
+        rgba(150, 150, 150, 0.9) 95%
+      );
+    }
   }
 }
 
