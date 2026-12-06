@@ -40,7 +40,7 @@
     inset: -60% -60% -60% 0;
     /* smaller perspective value more perspective. rotating on the Y axis -> 
     positive value, right edge moves away from you */
-    transform: perspective(7rem) rotateY(10deg);
+    transform: perspective(9.13vw) rotateY(10deg);
     transform-origin: left center;
     background:
       linear-gradient(
@@ -50,9 +50,9 @@
       ),
       repeating-linear-gradient(
         to bottom,
-        rgb(165, 165, 165, 0.55) 0 0.05rem,
-        rgb(65, 65, 65, 0.55) 0.05rem 1.8rem,
-        rgb(13, 13, 13, 0.55) 1.8rem 1.9rem
+        rgb(165, 165, 165, 0.55) 0 0.07vw,
+        rgb(65, 65, 65, 0.55) 0.07vw 2.52vw,
+        rgb(13, 13, 13, 0.55) 2.52vw 2.66vw
       ),
       linear-gradient(
         to bottom,
