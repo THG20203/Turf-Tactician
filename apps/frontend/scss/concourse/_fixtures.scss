@@ -24,10 +24,8 @@
       repeating-linear-gradient(
         to bottom right,
         rgba(48, 47, 47, 0.5) 0 0.02rem,
-        transparent 0.02rem
-          0.05rem,
-        rgba(67, 67, 67, 0.5) 0.05rem
-          0.052rem
+        transparent 0.02rem 0.05rem,
+        rgba(67, 67, 67, 0.5) 0.05rem 0.052rem
       ),
       linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
   }
@@ -43,10 +41,8 @@
       repeating-linear-gradient(
         to bottom left,
         rgba(48, 47, 47, 0.5) 0 0.02rem,
-        transparent 0.02rem
-          0.07rem,
-        rgba(67, 67, 67, 0.5) 0.07rem
-          0.072rem
+        transparent 0.02rem 0.07rem,
+        rgba(67, 67, 67, 0.5) 0.07rem 0.072rem
       ),
       linear-gradient(to right, transparent, rgba(50, 50, 50, 0.3) 95% 100%);
   }
@@ -59,12 +55,18 @@
     bottom: 17%;
     width: 0.7%;
     left: 24%;
-    background: linear-gradient(
-      to right,
-      rgba(14, 14, 14, 0.9) 0 15%,
-      rgba(7, 7, 7, 0.6) 25% 35%,
-      rgba(232, 232, 232, 0.6) 40%,
-      rgba(7, 7, 7, 0.9) 60%
-    );
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        rgba(14, 14, 14, 0.7) 0 0.1rem,
+        transparent 0.1rem 3rem
+      ),
+      linear-gradient(
+        to right,
+        rgba(14, 14, 14, 0.9) 0 15%,
+        rgba(7, 7, 7, 0.6) 25% 35%,
+        rgba(232, 232, 232, 0.6) 40%,
+        rgba(7, 7, 7, 0.9) 60%
+      );
   }
 }
