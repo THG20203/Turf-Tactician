@@ -640,7 +640,15 @@
   }
 }
 
-concourse__horizontal-pipe--left-new
+.concourse {
+  &__horizontal-pipe--left-new {
+    position: absolute;
+    width: 24%;
+    height: 0.3%;
+    top: 31.5%;
+    background: red;
+  }
+}
 
 // Wiring
 .concourse {
