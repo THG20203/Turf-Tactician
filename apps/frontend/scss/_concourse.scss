@@ -577,42 +577,40 @@
 
 // Lighting
 /* Select the light inside the strut */
+/* Right-hand strut light */
+/* Right-hand strut light */
 .concourse {
   &__strut-side-top-light--right {
-    /* Position relative to the parent strut */
+    /* Position relative to the main concourse */
     position: absolute;
 
-    /* Align with the right edge of the parent */
+    /* Align with the right-hand strut */
     right: 0;
-
-    /* Align with the top edge of the parent */
     top: 0;
 
-    /* Use the full width of the parent */
-    width: 100%;
-
-    /* Use the full height of the parent */
+    /* Match the dimensions of the right-hand strut */
+    width: 30%;
     height: 100%;
 
-    /* Give the light a warm, off-white colour */
+    /* Warm, off-white light colour */
     background-color: rgb(255, 245, 210);
 
     clip-path: shape(
-      /* Start 62% across and 12.2% down the box */ from 62% 12.2%,
+      /* Start 62% across the box,
+         following the upper edge of the strut */
+      from 62% 12.5%,
 
-      /* Draw diagonally upwards to the top-right corner */ line to 100% 0%,
+      /* Draw diagonally upwards to the right edge */ line to 100% 1.35%,
 
-      /* Draw straight down to the bottom-right corner */ line to 100% 100%,
+      /* Draw down to the bottom edge of the strut,
+         NOT the bottom of the concourse */
+      line to 100% 3.71%,
 
-      /* Draw a curved line back to the original starting point.
+      /* Draw diagonally back towards the starting point */ line to 64% 14%,
 
-     62% 12.2% = where the curve finishes.
-
-     80% 15% = pull the curve towards a point
-     slightly further left, at the same height.
-
-     This creates an outward bend towards the left. */
-      curve to 62% 12.2% with 80% 15%,
+      /* Curve around the left-hand end of the light.
+         The control point creates a rounded edge. */
+      curve to 62% 12.5% with 61% 13.5%,
 
       /* Finish and seal the shape */ close
     );
