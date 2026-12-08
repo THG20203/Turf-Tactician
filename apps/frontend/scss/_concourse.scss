@@ -33,9 +33,9 @@
       inset: 0;
       pointer-events: none;
       background-image: repeating-linear-gradient(
-        transparent 0 0.05rem,
-        rgba(53, 53, 53, 0.1) 0.05rem 0.06rem,
-        transparent 0.06rem 0.07rem
+        transparent 0 0.1rem,
+        rgba(84, 84, 84, 0.2) 0.1rem 0.11rem,
+        transparent 0.11rem 0.12rem
       );
     }
     &::after {
@@ -674,7 +674,24 @@
 .concourse {
   &__ceiling-beam-bottom--left {
     position: absolute;
-    background-color: rgb(94, 94, 94);
+    background-color: red;
+    background-image:
+      radial-gradient(ellipse at 15% 25%, rgba(0, 0, 0, 0.5), transparent 28%),
+      radial-gradient(ellipse at 70% 50%, rgba(0, 0, 0, 0.3), transparent 15%),
+      radial-gradient(
+        ellipse at 45% 80%,
+        rgba(255, 255, 255, 0.2),
+        transparent 20%
+      );
+
+    background-size:
+      100% 20%,
+      // First gradient
+      100% 35%,
+      // Second gradient
+      100% 15%; // Third gradient
+
+    background-repeat: repeat-y, repeat-y, repeat-y;
     width: 40%;
     height: 25%;
     top: 0;
