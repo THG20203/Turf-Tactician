@@ -681,11 +681,12 @@
       radial-gradient(ellipse at 15% 25%, rgba(0, 0, 0, 0.5), transparent 28%),
       /* 70% over from left, 50% from top */
       radial-gradient(ellipse at 70% 50%, rgba(0, 0, 0, 0.3), transparent 15%),
+      /* lighter grey in far distance because 80% down */
       radial-gradient(
-        ellipse at 45% 80%,
-        rgba(255, 255, 255, 0.2),
-        transparent 20%
-      );
+          ellipse at 45% 80%,
+          rgba(255, 255, 255, 0.2),
+          transparent 20%
+        );
 
     background-size:
       100% 20%,
