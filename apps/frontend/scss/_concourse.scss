@@ -674,9 +674,8 @@
 .concourse {
   &__ceiling-beam-bottom--left {
     position: absolute;
-    background-color: red;
-    background-image:
-    /* ellipse = oval, 15% over from left, 25% from top. 
+    background-image: 
+      /* ellipse = oval, 15% over from left, 25% from top. 
     then 50% black in center, transparent 28% out from center */
       radial-gradient(ellipse at 15% 25%, rgba(0, 0, 0, 0.5), transparent 28%),
       /* 70% over from left, 50% from top */
@@ -686,15 +685,19 @@
           ellipse at 45% 80%,
           rgba(255, 255, 255, 0.2),
           transparent 20%
-        );
-
+        ),
+      linear-gradient(to bottom, rgb(179, 179, 179, 0.7), rgb(42, 42, 42));
     background-size:
-      /* First gradient */
+      /* First gradient  - first value: width, second value: height */
       100% 40%,
-      /* Second gradient */ 100% 35%,
-      /* Third gradient */ 100% 15%;
+      /* Second gradient - first value: width, second value: height */ 100% 35%,
+      /* Third gradient - first value: width, second value: height */ 100% 35%,
+      /* Fourth gradient - first value: width, second value: height */ 100% 100%;
 
-    background-repeat: repeat-y, repeat-y, repeat-y;
+    background-repeat: /* First gradient */
+      repeat-y,
+      /* First gradient */ repeat-y,
+      /* First gradient */ repeat-y;
     width: 40%;
     height: 25%;
     top: 0;
