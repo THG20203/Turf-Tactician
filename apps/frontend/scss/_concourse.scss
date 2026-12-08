@@ -686,6 +686,7 @@
           rgba(255, 255, 255, 0.2),
           transparent 20%
         ),
+      /* putting base color on BOTTOM of declarations - provides underlying conrete color. */
       linear-gradient(to bottom, rgb(179, 179, 179, 0.7), rgb(42, 42, 42));
     background-size:
       /* First gradient  - first value: width, second value: height */
