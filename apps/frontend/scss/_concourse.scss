@@ -689,11 +689,10 @@
         );
 
     background-size:
-      100% 20%,
-      // First gradient
-      100% 35%,
-      // Second gradient
-      100% 15%; // Third gradient
+      /* First gradient */
+      100% 40%,
+      /* Second gradient */ 100% 35%,
+      /* Third gradient */ 100% 15%;
 
     background-repeat: repeat-y, repeat-y, repeat-y;
     width: 40%;
