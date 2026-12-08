@@ -734,14 +734,8 @@
       radial-gradient(ellipse at 15% 25%, rgba(0, 0, 0, 0.5), transparent 28%),
       /* 70% over from left, 50% from top */
       radial-gradient(ellipse at 70% 50%, rgba(0, 0, 0, 0.3), transparent 15%),
-      /* lighter grey in far distance because 80% down */
-      radial-gradient(
-          ellipse at 45% 80%,
-          rgba(255, 255, 255, 0.2),
-          transparent 20%
-        ),
       /* putting base color on BOTTOM of declarations - provides underlying concrete color. */
-      linear-gradient(to bottom, rgba(72, 72, 72, 0.7), rgb(42, 42, 42)),
+      linear-gradient(to bottom, rgba(54, 54, 54, 0.7), rgb(18, 18, 18, 0.9)),
       repeating-linear-gradient(
         to right,
         rgba(0, 0, 0, 0.5) 0 0.1rem,
@@ -756,15 +750,11 @@
       /* First gradient  - first value: width, second value: height */
       100% 40%,
       /* Second gradient - first value: width, second value: height */ 100% 35%,
-      /* Third gradient - first value: width, second value: height */ 100% 35%,
+      /* Third gradient - first value: width, second value: height */ 100% 100%,
       /* Fourth gradient - first value: width, second value: height */ 100% 100%,
-      /* Fifth gradient - first value: width, second value: height */ 100% 100%,
-      /* Sixth gradient - first value: width, second value: height */ 100% 100%;
+      /* Fifth gradient - first value: width, second value: height */ 100% 100%;
 
-    background-repeat: /* First gradient */
-      repeat-y,
-      /* Second gradient */ repeat-y,
-      /* Third gradient */ repeat-y;
+    background-repeat: /* First & second gradient */ repeat-y, repeat-y;
     width: 21.8%;
     height: 25%;
     top: 0;
@@ -782,7 +772,8 @@
 .concourse {
   &__ceiling-beam-bottom--right {
     position: absolute;
-    background-color: rgb(58, 58, 59);
+    // background-color: rgb(58, 58, 59);
+    background-color: red;
     width: 30%;
     height: 25%;
     top: 0;
