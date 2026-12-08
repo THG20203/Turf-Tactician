@@ -679,6 +679,7 @@
     /* ellipse = oval, 15% over from left, 25% from top. 
     then 50% black in center, transparent 28% out from center */
       radial-gradient(ellipse at 15% 25%, rgba(0, 0, 0, 0.5), transparent 28%),
+      /* 70% over from left, 50% from top */
       radial-gradient(ellipse at 70% 50%, rgba(0, 0, 0, 0.3), transparent 15%),
       radial-gradient(
         ellipse at 45% 80%,
