@@ -829,6 +829,57 @@
       line to 0% 100%,
       close
     );
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: perspective(100rem) rotateX(-60deg);
+      transform-origin: center top;
+      background-image:
+        radial-gradient(
+          circle,
+          rgba(100, 100, 100, 0.65) 2.5px,
+          transparent 3px
+        ),
+        radial-gradient(
+          circle,
+          rgba(100, 100, 100, 0.65) 2px,
+          transparent 2.5px
+        ),
+        radial-gradient(
+          circle,
+          rgba(100, 100, 100, 0.65) 1.5px,
+          transparent 2px
+        ),
+        radial-gradient(
+          circle,
+          rgba(100, 100, 100, 0.65) 1px,
+          transparent 1.5px
+        ),
+        radial-gradient(
+          circle,
+          rgba(100, 100, 100, 0.65) 0.5px,
+          transparent 1px
+        );
+
+      background-size:
+        /* first value = width, second value = height */
+        6% 7%,
+        5% 5.5%,
+        4% 4.5%,
+        3% 3.5%,
+        2% 2.5%;
+
+      background-position:
+      /* first value = horizontal position, second value = vertical position */
+        0% 10%,
+        0% 35%,
+        0% 55%,
+        0% 75%,
+        0% 90%;
+
+      background-repeat: repeat-x;
+    }
   }
 }
 
