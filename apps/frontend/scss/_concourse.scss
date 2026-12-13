@@ -1424,3 +1424,21 @@
     }
   }
 }
+
+.concourse {
+  &__ceiling-access-panel--one {
+    position: absolute;
+    left: 39%;
+    top: 1%;
+    width: 7%;
+    height: 7%;
+    background: blue;
+    clip-path: shape(
+      from 0% 0%,
+      line to 100% 0%,
+      line to 90% 100%,
+      line to 19% 100%,
+      close
+    );
+  }
+}
