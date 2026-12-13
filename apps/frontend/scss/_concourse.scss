@@ -1432,7 +1432,11 @@
     top: 1%;
     width: 7%;
     height: 7%;
-    background: blue;
+    background: linear-gradient(
+      to bottom,
+      rgb(69, 69, 69),
+      rgba(72, 72, 72, 0.5)
+    );
     clip-path: shape(
       from 0% 0%,
       line to 100% 0%,
@@ -1440,5 +1444,44 @@
       line to 19% 100%,
       close
     );
+    &--inner {
+      position: absolute;
+      left: 39.15%;
+      top: 1.15%;
+      width: 6.75%;
+      height: 6.75%;
+      background: linear-gradient(
+        to bottom,
+        rgb(113, 113, 113),
+        rgba(116, 116, 116, 0.5)
+      );
+      clip-path: shape(
+        from 0% 0%,
+        line to 100% 0%,
+        line to 90% 100%,
+        line to 19% 100%,
+        close
+      );
+      &--lines {
+        position: absolute;
+        left: 39.35%;
+        top: 1.4%;
+        width: 6.25%;
+        height: 6.25%;
+        background: repeating-linear-gradient(
+          to bottom,
+          transparent 0 0.2rem,
+          rgb(63, 63, 63) 0.2rem 0.35rem,
+          transparent 0.35rem 0.4rem
+        );
+        clip-path: shape(
+          from 0% 0%,
+          line to 100% 0%,
+          line to 90% 100%,
+          line to 19% 100%,
+          close
+        );
+      }
+    }
   }
 }
