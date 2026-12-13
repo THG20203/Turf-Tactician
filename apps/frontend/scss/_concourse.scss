@@ -1515,3 +1515,21 @@
     }
   }
 }
+
+.concourse__ceiling {
+  &--bottom-right-box-bottom {
+    position: absolute;
+    top: 30%;
+    left: 67%;
+    width: 15%;
+    height: 5%;
+    background: red;
+    clip-path: shape(
+      from 20% 40%,
+      line to 36% 40%,
+      line to 13% 100%,
+      line to 0% 100%,
+      close
+    );
+  }
+}
