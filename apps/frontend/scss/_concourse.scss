@@ -561,11 +561,11 @@
       pointer-events: none;
 
       background:
-        linear-gradient(to bottom, rgb(40, 40, 40, 0.6), rgb(58, 58, 58, 0.2)),
+        linear-gradient(to bottom, rgb(40, 40, 40, 0.9), rgb(58, 58, 58, 0.8)),
         repeating-linear-gradient(
           90deg,
           transparent 0.1rem 0.3rem,
-          rgba(157, 157, 157, 0.6) 0.3rem 0.4rem,
+          rgba(88, 87, 87) 0.3rem 0.4rem,
           transparent 0.4rem 0.6rem
         );
     }
@@ -1635,7 +1635,71 @@
     left: 70%;
     width: 2.38%;
     height: 5.3%;
-    background: rgb(100, 100, 100);
+    background:
+  // Four metallic screws
+      radial-gradient(
+        circle at 10% 10%,
+        #d0d0d0 0.025rem,
+        #494949 0.05rem,
+        #777777 0.075rem,
+        transparent 0.09rem
+      ),
+      radial-gradient(
+        circle at 90% 10%,
+        #d0d0d0 0.025rem,
+        #494949 0.05rem,
+        #777777 0.075rem,
+        transparent 0.09rem
+      ),
+      radial-gradient(
+        circle at 10% 90%,
+        #d0d0d0 0.025rem,
+        #494949 0.05rem,
+        #777777 0.075rem,
+        transparent 0.09rem
+      ),
+      radial-gradient(
+        circle at 90% 90%,
+        #d0d0d0 0.025rem,
+        #494949 0.05rem,
+        #777777 0.075rem,
+        transparent 0.09rem
+      ),
+      // Subtle brushed metal texture
+      repeating-linear-gradient(
+          to bottom,
+          rgba(255, 255, 255, 0.025) 0,
+          transparent 0.0625rem,
+          rgba(0, 0, 0, 0.025) 0.125rem,
+          transparent 0.1875rem
+        ),
+      // Main metallic surface
+      linear-gradient(
+          135deg,
+          #a4a4a4 0%,
+          #969696 25%,
+          #858585 60%,
+          #727272 100%
+        );
+
+    border-radius: 0.1rem;
+
+    box-shadow:
+      inset 0.0625rem 0.0625rem 0.0625rem rgba(255, 255, 255, 0.3),
+      inset -0.0625rem -0.0625rem 0.0625rem rgba(0, 0, 0, 0.45),
+      -0.125rem 0.125rem 0.1875rem rgba(0, 0, 0, 0.35);
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 17%;
+      border: 0.0625rem solid rgba(0, 0, 0, 0.25);
+      border-radius: 0.0625rem;
+
+      box-shadow:
+        inset 0 0.0625rem 0.125rem rgba(0, 0, 0, 0.15),
+        0 0.0625rem 0 rgba(255, 255, 255, 0.15);
+      pointer-events: none;
+    }
   }
 }
 
