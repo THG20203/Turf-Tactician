@@ -1580,6 +1580,15 @@
     height: 1.1%;
     top: 30.75%;
     left: 10%;
-    background: red;
+    background: linear-gradient(
+      to bottom,
+      #333333 0%,
+      #555555 12%,
+      #929292 28%,
+      #b0b0b0 38%,
+      #777777 50%,
+      #484848 75%,
+      #252525 100%
+    );
   }
 }
