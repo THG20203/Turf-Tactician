@@ -454,7 +454,7 @@
     position: absolute;
     right: 0;
     bottom: 0;
-    background-color: black;
+    background: linear-gradient(to right, rgb(39, 38, 38), rgb(61, 61, 61));
     width: 30%;
     height: 100%;
     clip-path: shape(
@@ -1700,6 +1700,22 @@
         0 0.0625rem 0 rgba(255, 255, 255, 0.15);
       pointer-events: none;
     }
+  }
+}
+
+.concourse__ceiling {
+  &--bottom-right-box-left-side-shadow {
+    position: absolute;
+    top: 26.7%;
+    left: 67%;
+    width: 3%;
+    height: 5%;
+    background-image: linear-gradient(
+      to right,
+      rgba(86, 85, 85, 0.2),
+      rgba(41, 41, 41, 0.7)
+    );
+    clip-path: shape(from 0% 0%, line to 100% 0%, line to 0% 81%, close);
   }
 }
 
