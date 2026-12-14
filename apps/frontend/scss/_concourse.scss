@@ -454,9 +454,9 @@
     position: absolute;
     right: 0;
     bottom: 0;
-    background: linear-gradient(to right, rgb(39, 38, 38), rgb(61, 61, 61));
     width: 30%;
     height: 100%;
+
     clip-path: shape(
       from 0% 34%,
       line to 100% 7.43%,
@@ -464,6 +464,83 @@
       line to 0% 83%,
       close
     );
+
+    background:
+      // Shadow where the wall meets the rear pillar
+      linear-gradient(to right, rgba(0, 0, 0, 0.55), transparent 35%),
+      // Warm fluorescent light spill
+      radial-gradient(
+          ellipse at 92% 12%,
+          rgba(255, 242, 204, 0.16),
+          transparent 48%
+        ),
+      // Irregular concrete discolouration
+      radial-gradient(
+          ellipse at 28% 43%,
+          rgba(110, 106, 98, 0.18),
+          transparent 28%
+        ),
+      radial-gradient(ellipse at 75% 65%, rgba(0, 0, 0, 0.18), transparent 35%),
+      radial-gradient(
+        ellipse at 85% 35%,
+        rgba(150, 145, 135, 0.1),
+        transparent 25%
+      ),
+      radial-gradient(
+        ellipse at 35% 85%,
+        rgba(20, 18, 15, 0.25),
+        transparent 35%
+      ),
+      // Dirt accumulating towards the floor
+      linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent 30%),
+      // Fine concrete texture
+      repeating-linear-gradient(
+          87deg,
+          rgba(255, 255, 255, 0.012) 0,
+          transparent 0.06rem,
+          rgba(0, 0, 0, 0.025) 0.12rem,
+          transparent 0.23rem
+        ),
+      // Base concrete colour
+      linear-gradient(
+          to right,
+          #34322f 0%,
+          #484641 40%,
+          #55534e 75%,
+          #62605a 100%
+        );
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      // Concrete pores and surface imperfections
+      background-image:
+        radial-gradient(
+          ellipse at 20% 30%,
+          rgba(0, 0, 0, 0.28) 0 0.025rem,
+          transparent 0.065rem
+        ),
+        radial-gradient(
+          ellipse at 65% 75%,
+          rgba(255, 255, 255, 0.16) 0 0.025rem,
+          transparent 0.055rem
+        ),
+        radial-gradient(
+          ellipse at 80% 20%,
+          rgba(0, 0, 0, 0.2) 0 0.04rem,
+          transparent 0.08rem
+        );
+
+      background-size:
+        0.83rem 1.13rem,
+        1.37rem 0.91rem,
+        1.91rem 1.47rem;
+
+      opacity: 0.55;
+    }
   }
 }
 
