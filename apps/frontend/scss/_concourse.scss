@@ -1738,3 +1738,23 @@
     );
   }
 }
+
+.concourse__ceiling--bottom-right-pipe--one {
+  position: absolute;
+  width: 40%;
+  background-color: rgb(46, 46, 46);
+  height: 0.2%;
+  top: 20%;
+  left: 60%;
+  transform: rotate(-26deg) translateX(15%);
+}
+
+.concourse__ceiling--bottom-right-pipe--two {
+  position: absolute;
+  width: 40%;
+  background-color: rgb(46, 46, 46);
+  height: 0.15%;
+  top: 20.5%;
+  left: 60%;
+  transform: rotate(-25.5deg) translateX(15%);
+}
