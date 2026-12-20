@@ -1925,3 +1925,31 @@
   &__ceiling-access-panel--two--inner--lines {
   }
 }
+
+.concourse {
+  &__ceiling-access-panel--three {
+    position: absolute;
+    width: 10%;
+    height: 3.5%;
+    background-color: green;
+    top: 26%;
+    left: 23%;
+    clip-path: shape(
+      from 0% 0%,
+      line to 75% 0%,
+      line to 100% 100%,
+      line to 25% 100%,
+      close
+    );
+  }
+}
+
+.concourse {
+  &__ceiling-access-panel--three--inner {
+  }
+}
+
+.concourse {
+  &__ceiling-access-panel--three--inner--lines {
+  }
+}
