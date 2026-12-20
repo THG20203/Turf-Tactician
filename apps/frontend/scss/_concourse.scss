@@ -2161,50 +2161,83 @@
     height: 0.25%;
     top: 13%;
     left: 64%;
-    background: rgba(49, 49, 49, 0.9);
-  }
-}
 
-.concourse {
-  &__ceiling--middle-right-pipe--two {
-    position: absolute;
-    width: 0.1%;
-    height: 1%;
-    top: 12%;
-    left: 65%;
-    background: rgba(24, 24, 24, 0.9);
-  }
-}
+    background: linear-gradient(
+      to bottom,
+      #353535 0%,
+      #555555 25%,
+      #464646 45%,
+      #303030 75%,
+      #252525 100%
+    );
 
-.concourse {
-  &__ceiling--middle-right-pipe--three {
-    position: absolute;
-    width: 0.1%;
-    height: 2%;
-    top: 11%;
-    left: 70%;
-    background: rgba(24, 24, 24, 0.9);
-  }
-}
+    border-radius: 0.05rem;
 
-.concourse {
-  &__ceiling--middle-right-pipe--four {
-    position: absolute;
-    width: 0.1%;
-    height: 2%;
-    top: 11%;
-    left: 75%;
-    background: rgba(24, 24, 24, 0.9);
+    box-shadow:
+      0 0.08rem 0.12rem rgba(0, 0, 0, 0.17),
+      0 0.15rem 0.3rem rgba(0, 0, 0, 0.08);
   }
-}
 
-.concourse {
+  &__ceiling--middle-right-pipe--two,
+  &__ceiling--middle-right-pipe--three,
+  &__ceiling--middle-right-pipe--four,
   &__ceiling--middle-right-pipe--five {
     position: absolute;
     width: 0.1%;
+
+    background: linear-gradient(
+      to right,
+      #292929 0%,
+      #555555 30%,
+      #484848 50%,
+      #303030 80%,
+      #222222 100%
+    );
+
+    box-shadow: 0.06rem 0 0.12rem rgba(0, 0, 0, 0.15);
+
+    // Ceiling contact shadow
+    &::before {
+      content: "";
+      position: absolute;
+      width: 400%;
+      height: 0.12rem;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -40%);
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.3) 0%,
+        rgba(43, 43, 43, 0.1) 45%,
+        transparent 75%
+      );
+
+      filter: blur(0.04rem);
+    }
+  }
+
+  &__ceiling--middle-right-pipe--two {
+    height: 1%;
+    top: 12%;
+    left: 65%;
+  }
+
+  &__ceiling--middle-right-pipe--three {
+    height: 2%;
+    top: 11%;
+    left: 70%;
+  }
+
+  &__ceiling--middle-right-pipe--four {
+    height: 2%;
+    top: 11%;
+    left: 75%;
+  }
+
+  &__ceiling--middle-right-pipe--five {
     height: 2%;
     top: 11%;
     left: 80%;
-    background: rgba(24, 24, 24, 0.9);
   }
 }
