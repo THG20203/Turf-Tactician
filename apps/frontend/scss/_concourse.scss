@@ -2164,11 +2164,11 @@
 
     background: linear-gradient(
       to bottom,
-      #353535 0%,
-      #555555 25%,
-      #464646 45%,
-      #303030 75%,
-      #252525 100%
+      #252525 0%,
+      #505050 25%,
+      #383838 45%,
+      #202020 75%,
+      #151515 100%
     );
 
     border-radius: 0.05rem;
@@ -2187,11 +2187,11 @@
 
     background: linear-gradient(
       to right,
-      #292929 0%,
-      #555555 30%,
-      #484848 50%,
-      #303030 80%,
-      #222222 100%
+      #181818 0%,
+      #484848 30%,
+      #353535 50%,
+      #242424 80%,
+      #151515 100%
     );
 
     box-shadow: 0.06rem 0 0.12rem rgba(0, 0, 0, 0.15);
@@ -2246,17 +2246,17 @@
   &__ceiling--middle-lower-right-pipe--one {
     position: absolute;
     width: 16.18%;
-    height: 0.25%;
+    height: 0.15%;
     top: 18%;
     left: 59.5%;
 
     background: linear-gradient(
       to bottom,
-      #353535 0%,
-      #555555 25%,
-      #464646 45%,
-      #303030 75%,
-      #252525 100%
+      #282828 0%,
+      #484848 25%,
+      #343434 45%,
+      #232323 75%,
+      #191919 100%
     );
 
     border-radius: 0.05rem;
@@ -2271,15 +2271,15 @@
   &__ceiling--middle-lower-right-pipe--four,
   &__ceiling--middle-lower-right-pipe--five {
     position: absolute;
-    width: 0.1%;
+    width: 0.08%;
 
     background: linear-gradient(
       to right,
-      #292929 0%,
-      #555555 30%,
-      #484848 50%,
-      #303030 80%,
-      #222222 100%
+      #202020 0%,
+      #424242 30%,
+      #303030 50%,
+      #252525 80%,
+      #191919 100%
     );
 
     box-shadow: 0.06rem 0 0.12rem rgba(0, 0, 0, 0.15);
@@ -2327,5 +2327,93 @@
     height: 2%;
     top: 16%;
     left: 75.5%;
+  }
+}
+
+.concourse {
+  &__ceiling--middle-rear-right-pipe--one {
+    position: absolute;
+    width: 14%;
+    height: 0.12%;
+    top: 22%;
+    left: 56%;
+
+    background: linear-gradient(
+      to bottom,
+      #2c2c2c 0%,
+      #424242 25%,
+      #323232 45%,
+      #262626 75%,
+      #1d1d1d 100%
+    );
+
+    border-radius: 0.05rem;
+
+    box-shadow:
+      0 0.06rem 0.1rem rgba(0, 0, 0, 0.15),
+      0 0.12rem 0.25rem rgba(0, 0, 0, 0.06);
+  }
+
+  &__ceiling--middle-rear-right-pipe--two,
+  &__ceiling--middle-rear-right-pipe--three,
+  &__ceiling--middle-rear-right-pipe--four,
+  &__ceiling--middle-rear-right-pipe--five {
+    position: absolute;
+    width: 0.07%;
+
+    background: linear-gradient(
+      to right,
+      #242424 0%,
+      #3e3e3e 30%,
+      #303030 50%,
+      #262626 80%,
+      #1d1d1d 100%
+    );
+
+    box-shadow: 0.05rem 0 0.1rem rgba(0, 0, 0, 0.12);
+
+    // Ceiling contact shadow
+    &::before {
+      content: "";
+      position: absolute;
+      width: 400%;
+      height: 0.1rem;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -40%);
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.25) 0%,
+        rgba(43, 43, 43, 0.08) 45%,
+        transparent 75%
+      );
+
+      filter: blur(0.04rem);
+    }
+  }
+
+  &__ceiling--middle-rear-right-pipe--two {
+    height: 0.75%;
+    top: 21.25%;
+    left: 57%;
+  }
+
+  &__ceiling--middle-rear-right-pipe--three {
+    height: 1.25%;
+    top: 20.75%;
+    left: 61.3%;
+  }
+
+  &__ceiling--middle-rear-right-pipe--four {
+    height: 1.25%;
+    top: 20.75%;
+    left: 65.6%;
+  }
+
+  &__ceiling--middle-rear-right-pipe--five {
+    height: 1.25%;
+    top: 20.75%;
+    left: 69.9%;
   }
 }
