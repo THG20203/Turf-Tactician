@@ -1902,15 +1902,15 @@
   &__ceiling-access-panel--two {
     position: absolute;
     width: 6%;
-    height: 4%;
+    height: 3%;
     background-color: rgb(255, 0, 0);
     top: 14%;
     left: 16%;
     clip-path: shape(
       from 0% 0%,
-      line to 54% 0%,
+      line to 55% 0%,
       line to 100% 100%,
-      line to 57% 100%,
+      line to 50% 100%,
       close
     );
   }
@@ -1980,11 +1980,11 @@
 .concourse {
   &__ceiling-access-panel--fifth {
     position: absolute;
-    width: 10%;
-    height: 3.5%;
-    background-color: blue;
-    top: 26%;
-    left: 56%;
+    width: 11%;
+    height: 4%;
+    background-color: rgb(183, 255, 0);
+    top: 2%;
+    left: 77%;
     clip-path: shape(
       from 35% 0%,
       line to 100% 0%,
