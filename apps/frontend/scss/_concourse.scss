@@ -1903,7 +1903,16 @@
     position: absolute;
     width: 6%;
     height: 3%;
-    background-color: rgb(255, 0, 0);
+    background: linear-gradient(
+      to bottom,
+      #9c9c9c 0%,
+      #979797 12%,
+      #929292 28%,
+      #939393 38%,
+      #777777 50%,
+      #4a4a4a 75%,
+      #656565 100%
+    );
     top: 14%;
     left: 16%;
     clip-path: shape(
@@ -1918,6 +1927,32 @@
 
 .concourse {
   &__ceiling-access-panel--two--inner {
+    position: absolute;
+    width: 6%;
+    height: 3%;
+    top: 14%;
+    left: 16%;
+    background: rgba(49, 49, 49, 0.7);
+
+    clip-path: polygon(0% 0%, 55% 0%, 100% 100%, 50% 100%);
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+
+      background: linear-gradient(
+        to bottom,
+        #828282 0%,
+        #6f6f6f 12%,
+        #7c7c7c 28%,
+        #777777 50%,
+        #545454 75%,
+        #656565 100%
+      );
+
+      clip-path: polygon(2% 2%, 55% 2%, 98% 98%, 50% 98%);
+    }
   }
 }
 
@@ -1988,7 +2023,7 @@
     clip-path: shape(
       from 38% 0%,
       line to 100% 0%,
-      line to 60% 100%,
+      line to 57% 100%,
       line to 0% 100%,
       close
     );
