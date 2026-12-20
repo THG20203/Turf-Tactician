@@ -1874,22 +1874,54 @@
   }
 }
 
-.concourse__ceiling--bottom-right-pipe--one {
-  position: absolute;
-  width: 40%;
-  background-color: rgb(46, 46, 46);
-  height: 0.2%;
-  top: 20%;
-  left: 60%;
-  transform: rotate(-26deg) translateX(15%);
+.concourse {
+  &__ceiling--bottom-right-pipe--one {
+    position: absolute;
+    width: 40%;
+    background-color: rgb(46, 46, 46);
+    height: 0.2%;
+    top: 20%;
+    left: 60%;
+    transform: rotate(-26deg) translateX(15%);
+  }
 }
 
-.concourse__ceiling--bottom-right-pipe--two {
-  position: absolute;
-  width: 40%;
-  background-color: rgb(46, 46, 46);
-  height: 0.2%;
-  top: 20.5%;
-  left: 60%;
-  transform: rotate(-25.5deg) translateX(15%);
+.concourse {
+  &__ceiling--bottom-right-pipe--two {
+    position: absolute;
+    width: 40%;
+    background-color: rgb(46, 46, 46);
+    height: 0.2%;
+    top: 20.5%;
+    left: 60%;
+    transform: rotate(-25.5deg) translateX(15%);
+  }
+}
+
+.concourse {
+  &__ceiling-access-panel--two {
+    position: absolute;
+    width: 6%;
+    height: 4%;
+    background-color: rgb(255, 0, 0);
+    top: 14%;
+    left: 16%;
+    clip-path: shape(
+      from 0% 0%,
+      line to 55% 0%,
+      line to 100% 100%,
+      line to 55% 100%,
+      close
+    );
+  }
+}
+
+.concourse {
+  &__ceiling-access-panel--two--inner {
+  }
+}
+
+.concourse {
+  &__ceiling-access-panel--two--inner--lines {
+  }
 }
