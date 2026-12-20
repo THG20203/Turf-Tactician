@@ -2156,10 +2156,55 @@
 
 .concourse {
   &__ceiling--middle-right-pipe--one {
+    position: absolute;
+    width: 16.18%;
+    height: 0.25%;
+    top: 13%;
+    left: 64%;
+    background: rgba(49, 49, 49, 0.9);
   }
 }
 
 .concourse {
   &__ceiling--middle-right-pipe--two {
+    position: absolute;
+    width: 0.1%;
+    height: 1%;
+    top: 12%;
+    left: 65%;
+    background: rgba(24, 24, 24, 0.9);
+  }
+}
+
+.concourse {
+  &__ceiling--middle-right-pipe--three {
+    position: absolute;
+    width: 0.1%;
+    height: 2%;
+    top: 11%;
+    left: 70%;
+    background: rgba(24, 24, 24, 0.9);
+  }
+}
+
+.concourse {
+  &__ceiling--middle-right-pipe--four {
+    position: absolute;
+    width: 0.1%;
+    height: 2%;
+    top: 11%;
+    left: 75%;
+    background: rgba(24, 24, 24, 0.9);
+  }
+}
+
+.concourse {
+  &__ceiling--middle-right-pipe--five {
+    position: absolute;
+    width: 0.1%;
+    height: 2%;
+    top: 11%;
+    left: 80%;
+    background: rgba(24, 24, 24, 0.9);
   }
 }
