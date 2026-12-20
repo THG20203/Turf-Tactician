@@ -2241,3 +2241,91 @@
     left: 80%;
   }
 }
+
+.concourse {
+  &__ceiling--middle-lower-right-pipe--one {
+    position: absolute;
+    width: 16.18%;
+    height: 0.25%;
+    top: 18%;
+    left: 59.5%;
+
+    background: linear-gradient(
+      to bottom,
+      #353535 0%,
+      #555555 25%,
+      #464646 45%,
+      #303030 75%,
+      #252525 100%
+    );
+
+    border-radius: 0.05rem;
+
+    box-shadow:
+      0 0.08rem 0.12rem rgba(0, 0, 0, 0.17),
+      0 0.15rem 0.3rem rgba(0, 0, 0, 0.08);
+  }
+
+  &__ceiling--middle-lower-right-pipe--two,
+  &__ceiling--middle-lower-right-pipe--three,
+  &__ceiling--middle-lower-right-pipe--four,
+  &__ceiling--middle-lower-right-pipe--five {
+    position: absolute;
+    width: 0.1%;
+
+    background: linear-gradient(
+      to right,
+      #292929 0%,
+      #555555 30%,
+      #484848 50%,
+      #303030 80%,
+      #222222 100%
+    );
+
+    box-shadow: 0.06rem 0 0.12rem rgba(0, 0, 0, 0.15);
+
+    // Ceiling contact shadow
+    &::before {
+      content: "";
+      position: absolute;
+      width: 400%;
+      height: 0.12rem;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -40%);
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.3) 0%,
+        rgba(43, 43, 43, 0.1) 45%,
+        transparent 75%
+      );
+
+      filter: blur(0.04rem);
+    }
+  }
+
+  &__ceiling--middle-lower-right-pipe--two {
+    height: 1%;
+    top: 17%;
+    left: 60.5%;
+  }
+
+  &__ceiling--middle-lower-right-pipe--three {
+    height: 2%;
+    top: 16%;
+    left: 65.5%;
+  }
+
+  &__ceiling--middle-lower-right-pipe--four {
+    height: 2%;
+    top: 16%;
+    left: 70.5%;
+  }
+
+  &__ceiling--middle-lower-right-pipe--five {
+    height: 2%;
+    top: 16%;
+    left: 75.5%;
+  }
+}
