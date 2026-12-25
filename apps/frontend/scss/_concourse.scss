@@ -2707,5 +2707,23 @@
 
 .concourse {
   &__ceiling--middle-box--left {
+    position: absolute;
+    width: 0.8%;
+    height: 3.25%;
+    top: 3.5%;
+    left: 50.77%;
+    background: linear-gradient(
+      to bottom,
+      #3d3c3c 0%,
+      #333333 75%,
+      #252525 100%
+    );
+    clip-path: shape(
+      from 0% 50%,
+      line to 100% 0%,
+      line to 100% 62%,
+      line to 0% 100%,
+      close
+    );
   }
 }
