@@ -2670,7 +2670,12 @@
     height: 2.5%;
     top: 5.5%;
     left: 50.75%;
-    background: red;
+    background: linear-gradient(
+      to bottom,
+      #383838 0%,
+      #303030 75%,
+      #252525 100%
+    );
     clip-path: shape(
       from 20% 0%,
       line to 100% 0%,
@@ -2688,7 +2693,15 @@
     height: 2%;
     top: 3.5%;
     left: 51.55%;
-    background: yellow;
+    background:
+      /* #505050 0.8px - Keeps the colour solid dark grey from the centre 
+      to a radius of 0.8px. transparent 1px	Fades the colour to 
+      completely transparent at a radius of 1px. */
+      radial-gradient(circle at 10% 10%, #505050 0.8px, transparent 1px),
+      radial-gradient(circle at 90% 10%, #505050 0.8px, transparent 1px),
+      radial-gradient(circle at 10% 90%, #505050 0.8px, transparent 1px),
+      radial-gradient(circle at 90% 90%, #505050 0.8px, transparent 1px),
+      linear-gradient(to bottom, rgb(116, 116, 116), rgb(98, 97, 97));
   }
 }
 
