@@ -1,0 +1,28 @@
+$font-primary: "Barlow Semi Condensed", sans-serif;
+$font-secondary: "Inter", sans-serif;
+
+body {
+  font-family: $font-primary;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+}
+
+p {
+  font-family: $font-secondary;
+  line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
