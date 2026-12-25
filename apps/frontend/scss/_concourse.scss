@@ -2348,19 +2348,58 @@
   &__ceiling--sign {
     &--sticker--yellow {
       position: absolute;
-      width: 19.9%;
+      width: 18%;
       height: 6.5%;
       top: 22.2%;
       left: 30.2%;
       background: rgb(171, 171, 1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      &--text {
+        color: rgb(14, 13, 13);
+        display: flex;
+        gap: 1rem;
+        &::after {
+          content: "";
+          display: block;
+          width: clamp(0.75rem, 0.5rem + 1vw, 2rem);
+          aspect-ratio: 1;
+          flex-shrink: 0;
+          background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21V3M4 11L12 3L20 11' fill='none' stroke='%230e0d0d' stroke-width='3' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E");
+          background-size: contain;
+          background-position: center;
+          background-repeat: no-repeat;
+        }
+      }
     }
     &--sticker--black {
       position: absolute;
-      width: 14.85%;
+      width: 16.7%;
       height: 6.5%;
       top: 22.2%;
-      left: 50%;
+      left: 48.25%;
       background: rgb(14, 13, 13);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      &--text {
+        color: rgb(216, 217, 207);
+        display: flex;
+        gap: 1rem;
+        &::after {
+          content: "";
+          display: block;
+          width: clamp(0.75rem, 0.5rem + 1vw, 2rem);
+          transform: rotate(90deg);
+          aspect-ratio: 1;
+          flex-shrink: 0;
+          background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21V3M4 11L12 3L20 11' fill='none' stroke='rgb(216, 217, 207)' stroke-width='3' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E");
+          background-size: contain;
+          background-position: center;
+          background-repeat: no-repeat;
+        }
+      }
     }
   }
 }
