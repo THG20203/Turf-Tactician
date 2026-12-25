@@ -2431,3 +2431,34 @@
     }
   }
 }
+
+.concourse {
+  &__ceiling--sign--support--one {
+    position: absolute;
+    width: 0.05%;
+    height: 7.5%;
+    top: 15%;
+    left: 32%;
+    background: linear-gradient(to right, rgb(50, 47, 47), rgb(14, 13, 13));
+    &::after {
+      content: "";
+      position: absolute;
+      width: 1000%;
+      height: 5%;
+      top: -2%;
+      left: -500%;
+      background: radial-gradient(rgb(18, 17, 17, 0.5), transparent);
+    }
+  }
+}
+
+.concourse {
+  &__ceiling--sign--support--two {
+    position: absolute;
+    width: 0.05%;
+    height: 4%;
+    top: 18.2%;
+    left: 62.5%;
+    background: linear-gradient(to right, rgb(50, 47, 47), rgb(14, 13, 13));
+  }
+}
