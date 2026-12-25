@@ -2901,13 +2901,75 @@
   }
 }
 
-/* Left pipe */
+/* Left pipe one */
 .concourse {
   &__ceiling--left-pipe {
     position: absolute;
     width: 15.5%;
     height: 0.4%;
     top: 20%;
+    left: 10%;
+
+    background: linear-gradient(
+      to bottom,
+      #301919 0%,
+      #502727 12%,
+      #754141 28%,
+      #683333 45%,
+      #512525 65%,
+      #3b1b1b 85%,
+      #261212 100%
+    );
+
+    border-radius: 0.08rem;
+
+    box-shadow:
+      0 0.15rem 0.25rem rgba(0, 0, 0, 0.25),
+      0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+
+    // Soft shadow cast onto the ceiling
+    &::before {
+      content: "";
+      position: absolute;
+      width: 102%;
+      height: 150%;
+      top: -120%;
+      left: -1%;
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(15, 13, 13, 0.1) 0%,
+        rgba(20, 18, 18, 0.1) 40%,
+        transparent 75%
+      );
+
+      filter: blur(0.25rem);
+      pointer-events: none;
+    }
+
+    // Subtle reflected light along the pipe
+    &::after {
+      content: "";
+      position: absolute;
+      width: 1%;
+      height: 200%;
+      top: -50%;
+      right: -0.5%;
+      background: radial-gradient(rgba(0, 0, 0, 0.3), transparent 100%);
+
+      filter: blur(0.04rem);
+      pointer-events: none;
+    }
+  }
+}
+
+/* Left pipe two */
+.concourse {
+  &__ceiling--left-pipe--two {
+    position: absolute;
+    width: 16%;
+    height: 0.3%;
+    top: 21%;
     left: 10%;
 
     background: linear-gradient(
