@@ -2662,3 +2662,37 @@
       0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
   }
 }
+
+.concourse {
+  &__ceiling--middle-box--bottom {
+    position: absolute;
+    width: 4%;
+    height: 2.5%;
+    top: 5.5%;
+    left: 50.75%;
+    background: red;
+    clip-path: shape(
+      from 20% 0%,
+      line to 100% 0%,
+      line to 80% 50%,
+      line to 0% 50%,
+      close
+    );
+  }
+}
+
+.concourse {
+  &__ceiling--middle-box--side {
+    position: absolute;
+    width: 3.2%;
+    height: 2%;
+    top: 3.5%;
+    left: 51.55%;
+    background: yellow;
+  }
+}
+
+.concourse {
+  &__ceiling--middle-box--left {
+  }
+}
