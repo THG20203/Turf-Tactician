@@ -2596,3 +2596,69 @@
       0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
   }
 }
+
+.concourse {
+  &__ceiling--middle-pipe--vertical-three {
+    position: absolute;
+    width: 0.1%;
+    height: 5%;
+    top: 6.25%;
+    left: 53%;
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        transparent 0% 19.5%,
+        rgba(20, 10, 10, 0.4) 19.5% 19.8%,
+        rgba(190, 140, 140, 0.15) 19.8% 20%
+      ),
+      linear-gradient(
+        to right,
+        #301919 0%,
+        #502727 12%,
+        #754141 28%,
+        #683333 45%,
+        #512525 65%,
+        #3b1b1b 85%,
+        #261212 100%
+      );
+
+    border-radius: 0.08rem;
+
+    box-shadow:
+      0 0.15rem 0.25rem rgba(0, 0, 0, 0.25),
+      0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+  }
+}
+
+.concourse {
+  &__ceiling--middle-pipe--vertical-four {
+    position: absolute;
+    width: 0.1%;
+    height: 5%;
+    top: 6.25%;
+    left: 53.5%;
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        transparent 0% 19.5%,
+        rgba(20, 10, 10, 0.4) 19.5% 19.8%,
+        rgba(190, 140, 140, 0.15) 19.8% 20%
+      ),
+      linear-gradient(
+        to right,
+        #301919 0%,
+        #502727 12%,
+        #754141 28%,
+        #683333 45%,
+        #512525 65%,
+        #3b1b1b 85%,
+        #261212 100%
+      );
+
+    border-radius: 0.08rem;
+
+    box-shadow:
+      0 0.15rem 0.25rem rgba(0, 0, 0, 0.25),
+      0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+  }
+}
