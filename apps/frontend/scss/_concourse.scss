@@ -3807,26 +3807,31 @@
   &__ceiling-pipe-right-box {
     &--bottom {
       position: absolute;
-      width: 7%;
+      width: 8.5%;
       height: 11%;
       top: 7.5%;
       left: 79%;
-      background: linear-gradient(
-        to bottom,
-        #555555 0%,
-        #4b4b4b 15%,
-        #414141 35%,
-        #393939 60%,
-        #303030 85%,
-        #252525 100%
-      );
+      background: #252525;
       clip-path: shape(
-        from 0% 72%,
-        line to 100% 0%,
-        line to 100% 37%,
-        line to 0% 100%,
+        from 0% 100%,
+        line to 82% 37%,
+        line to 97% 37%,
+        line to 10% 100%,
         close
       );
+    }
+  }
+}
+
+.concourse {
+  &__ceiling-pipe-right-box {
+    &--front {
+      position: absolute;
+      width: 1.25%;
+      height: 4%;
+      top: 7.5%;
+      left: 86%;
+      background: red;
     }
   }
 }
