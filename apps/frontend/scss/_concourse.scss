@@ -451,7 +451,215 @@
     bottom: 0;
     width: 100%;
     height: 17.5%;
-    background-color: blue;
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+      // Shadows where the floor meets the walls
+      linear-gradient(
+        to right,
+        rgba(12, 11, 10, 0.8) 0%,
+        rgba(22, 20, 18, 0.35) 17%,
+        transparent 32%,
+        transparent 65%,
+        rgba(25, 22, 19, 0.2) 78%,
+        rgba(10, 9, 8, 0.75) 100%
+      ),
+      // Light entering from the stadium
+      radial-gradient(
+          ellipse at 46% 0%,
+          rgba(205, 205, 192, 0.45),
+          rgba(175, 170, 155, 0.12) 40%,
+          transparent 75%
+        ),
+      // Uneven concrete patches
+      radial-gradient(
+          ellipse at 25% 65%,
+          rgba(40, 34, 29, 0.5),
+          transparent 25%
+        ),
+      radial-gradient(
+        ellipse at 57% 75%,
+        rgba(34, 30, 26, 0.45),
+        transparent 20%
+      ),
+      radial-gradient(
+        ellipse at 75% 30%,
+        rgba(155, 139, 120, 0.25),
+        transparent 25%
+      ),
+      radial-gradient(
+        ellipse at 39% 28%,
+        rgba(170, 159, 142, 0.2),
+        transparent 20%
+      ),
+      radial-gradient(
+        ellipse at 85% 85%,
+        rgba(27, 23, 20, 0.4),
+        transparent 25%
+      ),
+      // Main worn concrete colour
+      linear-gradient(
+          to bottom,
+          #77716a 0%,
+          #68615a 12%,
+          #746e65 25%,
+          #5c554e 40%,
+          #655d55 58%,
+          #504943 75%,
+          #625950 88%,
+          #4a433d 100%
+        );
+
+    // ----------------------------------------
+    // Surface roughness and imperfections
+    // ----------------------------------------
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      background:
+        // Small imperfections
+        radial-gradient(
+          ellipse at 13% 23%,
+          rgba(20, 18, 16, 0.25),
+          transparent 4%
+        ),
+        radial-gradient(
+          ellipse at 27% 68%,
+          rgba(190, 180, 165, 0.2),
+          transparent 7%
+        ),
+        radial-gradient(
+          ellipse at 43% 45%,
+          rgba(22, 20, 17, 0.35),
+          transparent 6%
+        ),
+        radial-gradient(
+          ellipse at 53% 83%,
+          rgba(195, 182, 165, 0.18),
+          transparent 9%
+        ),
+        radial-gradient(
+          ellipse at 66% 20%,
+          rgba(15, 13, 11, 0.25),
+          transparent 7%
+        ),
+        radial-gradient(
+          ellipse at 78% 55%,
+          rgba(170, 160, 148, 0.25),
+          transparent 6%
+        ),
+        // Irregular horizontal wear
+        repeating-linear-gradient(
+            174deg,
+            transparent 0rem 0.37rem,
+            rgba(190, 180, 165, 0.07) 0.37rem 0.42rem,
+            transparent 0.42rem 0.93rem,
+            rgba(25, 22, 18, 0.1) 0.93rem 0.97rem
+          ),
+        repeating-linear-gradient(
+          7deg,
+          transparent 0rem 0.63rem,
+          rgba(20, 18, 15, 0.09) 0.63rem 0.69rem,
+          transparent 0.69rem 1.23rem,
+          rgba(200, 190, 180, 0.05) 1.23rem 1.27rem
+        ),
+        // Fine concrete grain
+        repeating-radial-gradient(
+            ellipse at 17% 37%,
+            rgba(20, 17, 14, 0.07) 0rem 0.025rem,
+            transparent 0.035rem 0.17rem
+          );
+
+      opacity: 0.75;
+      filter: blur(0.025rem);
+    }
+
+    // ----------------------------------------
+    // Broken reflections on polished concrete
+    // ----------------------------------------
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      background:
+        // Left warm light reflection
+        radial-gradient(
+          ellipse 1.8% 85% at 24% 30%,
+          rgba(255, 222, 142, 0.85) 0%,
+          rgba(239, 190, 106, 0.55) 20%,
+          rgba(214, 164, 79, 0.2) 45%,
+          transparent 100%
+        ),
+        // Diffused surrounding amber reflection
+        radial-gradient(
+            ellipse 5% 95% at 24% 35%,
+            rgba(220, 170, 88, 0.2),
+            transparent 100%
+          ),
+        // First white stadium light reflection
+        radial-gradient(
+            ellipse 2.4% 95% at 39% 20%,
+            rgba(255, 255, 245, 0.95) 0%,
+            rgba(232, 232, 220, 0.5) 25%,
+            rgba(205, 205, 195, 0.15) 60%,
+            transparent 100%
+          ),
+        // Central white reflection
+        radial-gradient(
+            ellipse 2.8% 110% at 51% 15%,
+            rgba(255, 255, 250, 0.9) 0%,
+            rgba(235, 235, 225, 0.4) 30%,
+            transparent 100%
+          ),
+        // Right-hand warm reflection
+        radial-gradient(
+            ellipse 2.5% 85% at 67% 25%,
+            rgba(255, 223, 154, 0.8) 0%,
+            rgba(222, 179, 103, 0.45) 30%,
+            transparent 100%
+          ),
+        // Additional white reflection towards the right
+        radial-gradient(
+            ellipse 2% 80% at 75% 15%,
+            rgba(255, 255, 245, 0.75),
+            rgba(215, 215, 205, 0.25) 40%,
+            transparent 100%
+          ),
+        // Broad atmospheric reflected light
+        radial-gradient(
+            ellipse 40% 65% at 49% 0%,
+            rgba(210, 205, 193, 0.15),
+            transparent 100%
+          );
+
+      // Interrupt reflections so they resemble worn concrete
+      // rather than smooth, perfectly reflective glass.
+      mask-image: repeating-linear-gradient(
+        178deg,
+        black 0%,
+        black 2%,
+        rgba(0, 0, 0, 0.35) 3%,
+        black 5%,
+        rgba(0, 0, 0, 0.1) 6%,
+        black 8%,
+        rgba(0, 0, 0, 0.55) 10%,
+        black 12%,
+        transparent 13%,
+        black 15%
+      );
+
+      mix-blend-mode: screen;
+      filter: blur(0.065rem);
+      opacity: 0.85;
+    }
   }
 }
 
@@ -2390,11 +2598,11 @@
   }
 
   92% {
-    filter: brightness(0.8);
+    filter: brightness(0.5);
   }
 
   93% {
-    filter: brightness(1.2);
+    filter: brightness(1.5);
   }
 
   94% {
