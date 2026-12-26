@@ -6,7 +6,7 @@
     position: absolute;
     height: 35%;
     width: 100%;
-    background-color: #6a6a68;
+    background-color: #575757;
     background-image:
       linear-gradient(
         to bottom,
@@ -3043,6 +3043,28 @@
         rgb(68, 67, 67),
         rgb(96, 96, 96) 40%,
         rgb(68, 67, 67)
+      );
+  }
+}
+
+.concourse {
+  &__ceiling-horizontal-beam-bottom {
+    position: absolute;
+    width: 18%;
+    height: 0.5%;
+    top: 24%;
+    left: 10%;
+    background:
+      repeating-linear-gradient(
+        to right,
+        rgba(62, 62, 62, 0.5) 0rem 0.1rem,
+        transparent 0.1rem 2.5rem
+      ),
+      linear-gradient(
+        to bottom,
+        rgb(17, 17, 17, 0.8),
+        rgb(45, 44, 44) 40%,
+        rgb(17, 17, 17, 0.8)
       );
   }
 }
