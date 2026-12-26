@@ -2405,6 +2405,18 @@
   }
 }
 
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .concourse {
+    &__ceiling--sign {
+      &--sticker--yellow,
+      &--sticker--black {
+        animation: none;
+      }
+    }
+  }
+}
+
 .concourse {
   &__ceiling--sign {
     &--sticker--yellow {
