@@ -3775,6 +3775,19 @@
   }
 }
 
+.concourse {
+  &__ceiling-pipe-right-box {
+    &--side {
+      position: absolute;
+      width: 7%;
+      height: 11%;
+      top: 7.75%;
+      left: 79%;
+      background: red;
+    }
+  }
+}
+
 /* Reduced motion preferences */
 @media (prefers-reduced-motion: reduce) {
   .concourse {
