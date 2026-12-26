@@ -2405,18 +2405,6 @@
   }
 }
 
-/* Reduced motion preferences */
-@media (prefers-reduced-motion: reduce) {
-  .concourse {
-    &__ceiling--sign {
-      &--sticker--yellow,
-      &--sticker--black {
-        animation: none;
-      }
-    }
-  }
-}
-
 .concourse {
   &__ceiling--sign {
     &--sticker--yellow {
@@ -3265,6 +3253,18 @@
           filter: blur(0.25rem);
           pointer-events: none;
         }
+      }
+    }
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .concourse {
+    &__ceiling--sign {
+      &--sticker--yellow,
+      &--sticker--black {
+        animation: none;
       }
     }
   }
