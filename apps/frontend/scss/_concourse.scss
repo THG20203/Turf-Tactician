@@ -3781,9 +3781,16 @@
       position: absolute;
       width: 7%;
       height: 11%;
-      top: 7.75%;
+      top: 7.5%;
       left: 79%;
       background: red;
+      clip-path: shape(
+        from 0% 72%,
+        line to 100% 0%,
+        line to 100% 37%,
+        line to 0% 100%,
+        close
+      );
     }
   }
 }
