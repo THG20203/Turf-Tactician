@@ -3933,6 +3933,14 @@
   }
 }
 
+.concourse {
+  &__ceiling-pipe-middle-box {
+    &--pipe {
+      // Styles here
+    }
+  }
+}
+
 /* Reduced motion preferences */
 @media (prefers-reduced-motion: reduce) {
   .concourse {
