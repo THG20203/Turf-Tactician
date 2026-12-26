@@ -3917,16 +3917,16 @@
   &__ceiling-pipe-middle-box {
     &--front {
       position: absolute;
-      width: 9.2%;
-      height: 0.5%;
-      top: 6%;
-      left: 29%;
-      background: #212121;
+      width: 0.15%;
+      height: 3.7%;
+      top: 2.9%;
+      left: 38%;
+      background: rgb(54, 53, 53);
       clip-path: shape(
         from 0% 0%,
-        line to 98% 0%,
-        line to 99% 100%,
-        line to 2% 100%,
+        line to 100% 15%,
+        line to 100% 100%,
+        line to 0% 82%,
         close
       );
     }
