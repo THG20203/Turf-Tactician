@@ -17,6 +17,11 @@
         transparent 55.3%
       ),
       radial-gradient(
+        ellipse at 80% 40%,
+        rgba(26, 26, 26, 0.5),
+        transparent 20%
+      ),
+      radial-gradient(
         ellipse at 20% 70%,
         rgba(26, 26, 26, 0.5),
         transparent 25%
@@ -3841,7 +3846,7 @@
       background: linear-gradient(
         to bottom,
         #626262 0%,
-        #b3b3b3 78%,
+        #959393 78%,
         #6c6c6c 100%
       );
     }
