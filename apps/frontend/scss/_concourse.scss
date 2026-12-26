@@ -2422,7 +2422,7 @@
 .concourse {
   &__ceiling--sign {
     &--sticker--yellow {
-      animation: sign-flicker-yellow 3s infinite;
+      animation: sign-flicker-yellow 1.5s infinite;
       transition: box-shadow 0.3s ease;
       position: absolute;
       width: 18%;
@@ -2461,7 +2461,7 @@
       }
     }
     &--sticker--black {
-      animation: sign-flicker-yellow 3s infinite;
+      animation: sign-flicker-yellow 1.5s infinite;
       transition: box-shadow 0.3s ease;
       position: absolute;
       width: 16.7%;
@@ -2944,6 +2944,66 @@
       #512525 65%,
       #3b1b1b 85%,
       #261212 100%
+    );
+
+    border-radius: 0.08rem;
+
+    box-shadow:
+      0 0.15rem 0.25rem rgba(0, 0, 0, 0.25),
+      0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+
+    // Soft shadow cast onto the ceiling
+    &::before {
+      content: "";
+      position: absolute;
+      width: 102%;
+      height: 150%;
+      top: -120%;
+      left: -1%;
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(15, 13, 13, 0.1) 0%,
+        rgba(20, 18, 18, 0.1) 40%,
+        transparent 75%
+      );
+
+      filter: blur(0.25rem);
+      pointer-events: none;
+    }
+
+    // Subtle reflected light along the pipe
+    &::after {
+      content: "";
+      position: absolute;
+      width: 1%;
+      height: 200%;
+      top: -50%;
+      right: -0.5%;
+      background: radial-gradient(rgba(0, 0, 0, 0.3), transparent 100%);
+
+      filter: blur(0.04rem);
+      pointer-events: none;
+    }
+  }
+}
+
+.concourse {
+  &__ceiling--middle-back-pipe--three {
+    position: absolute;
+    width: 27.5%;
+    height: 0.6%;
+    top: 14%;
+    left: 27.75%;
+    background: linear-gradient(
+      to bottom,
+      #3a3a3a 0%,
+      #4f4e4e 12%,
+      #555555 28%,
+      #5f5e5e 45%,
+      #545353 65%,
+      #3a3a3a 85%,
+      #232323 100%
     );
 
     border-radius: 0.08rem;
