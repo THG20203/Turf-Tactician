@@ -2988,6 +2988,7 @@
   }
 }
 
+/* Middle back pipe three */
 .concourse {
   &__ceiling--middle-back-pipe--three {
     position: absolute;
@@ -3043,6 +3044,110 @@
       background: radial-gradient(rgba(0, 0, 0, 0.3), transparent 100%);
 
       filter: blur(0.04rem);
+      pointer-events: none;
+    }
+  }
+}
+
+/* Middle back pipe four */
+.concourse {
+  &__ceiling--middle-back-pipe--four {
+    position: absolute;
+    width: 23.25%;
+    height: 0.5%;
+    top: 18.25%;
+    left: 29.5%;
+    background: linear-gradient(
+      to bottom,
+      rgba(23, 25, 37, 0.9) 0%,
+      rgba(27, 29, 41, 0.9) 12%,
+      rgba(29, 31, 40, 0.9) 28%,
+      rgba(31, 33, 44, 0.9) 45%,
+      rgba(34, 36, 47, 0.9) 65%,
+      rgba(26, 29, 41, 0.9) 85%,
+      rgba(28, 30, 39, 0.9) 100%
+    );
+    border-radius: 0.08rem;
+    box-shadow:
+      0 0.15rem 0.25rem rgba(0, 0, 0, 0.25),
+      0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+
+    // Soft shadow cast onto the ceiling
+    &::before {
+      content: "";
+      position: absolute;
+      width: 102%;
+      height: 150%;
+      top: -120%;
+      left: -1%;
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(15, 13, 13, 0.1) 0%,
+        rgba(20, 18, 18, 0.1) 40%,
+        transparent 75%
+      );
+
+      filter: blur(0.25rem);
+      pointer-events: none;
+    }
+
+    // Subtle reflected light along the pipe
+    &::after {
+      content: "";
+      position: absolute;
+      width: 1%;
+      height: 200%;
+      top: -50%;
+      right: -0.5%;
+      background: radial-gradient(rgba(0, 0, 0, 0.3), transparent 100%);
+
+      filter: blur(0.04rem);
+      pointer-events: none;
+    }
+  }
+}
+
+/* Middle back pipe 5 - (across bottom) */
+.concourse {
+  &__ceiling--middle-back-pipe--five {
+    position: absolute;
+    width: 54%;
+    height: 0.5%;
+    top: 29.6%;
+    left: 15%;
+    background: linear-gradient(
+      to bottom,
+      rgba(23, 25, 37, 0.9) 0%,
+      rgba(27, 29, 41, 0.9) 12%,
+      rgba(29, 31, 40, 0.9) 28%,
+      rgba(31, 33, 44, 0.9) 45%,
+      rgba(34, 36, 47, 0.9) 65%,
+      rgba(26, 29, 41, 0.9) 85%,
+      rgba(28, 30, 39, 0.9) 100%
+    );
+    border-radius: 0.08rem;
+    box-shadow:
+      0 0.15rem 0.25rem rgba(0, 0, 0, 0.25),
+      0 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+
+    // Soft shadow cast onto the ceiling
+    &::before {
+      content: "";
+      position: absolute;
+      width: 102%;
+      height: 150%;
+      top: -120%;
+      left: -1%;
+
+      background: radial-gradient(
+        ellipse at center,
+        rgba(15, 13, 13, 0.1) 0%,
+        rgba(20, 18, 18, 0.1) 40%,
+        transparent 75%
+      );
+
+      filter: blur(0.25rem);
       pointer-events: none;
     }
   }
