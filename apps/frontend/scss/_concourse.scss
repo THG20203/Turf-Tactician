@@ -6,7 +6,7 @@
     position: absolute;
     height: 35%;
     width: 100%;
-    background-color: #5b5a5a;
+    background-color: #565555;
     background-image:
       linear-gradient(
         to bottom,
@@ -31,7 +31,7 @@
       radial-gradient(
         ellipse at 30% 80%,
         rgba(130, 125, 115, 0.2),
-        transparent 25%
+        transparent 30%
       ),
       radial-gradient(ellipse at 90% 10%, rgba(0, 0, 0, 0.5), transparent 40%);
     &::before {
@@ -645,7 +645,7 @@
       pointer-events: none;
 
       background:
-        linear-gradient(to bottom, rgb(40, 40, 40, 0.9), rgb(58, 58, 58, 0.8)),
+        linear-gradient(to bottom, rgb(40, 40, 40, 0.9), rgba(35, 35, 35, 0.8)),
         repeating-linear-gradient(
           90deg,
           transparent 0.1rem 0.3rem,
