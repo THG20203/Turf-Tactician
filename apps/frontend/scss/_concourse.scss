@@ -3936,6 +3936,41 @@
 .concourse {
   &__ceiling-pipe-middle-box {
     &--pipe {
+      position: absolute;
+      width: 5.5%;
+      height: 0.5%;
+      top: 5.1%;
+      left: 23.5%;
+
+      background: linear-gradient(
+        to bottom,
+        #252d3a 0%,
+        #354252 12%,
+        #465568 28%,
+        #3d4c5e 45%,
+        #303d4e 65%,
+        #252f3e 85%,
+        #1c2532 100%
+      );
+
+      &--two {
+        position: absolute;
+        width: 5.5%;
+        height: 1%;
+        top: 3.75%;
+        left: 23.5%;
+
+        background: linear-gradient(
+          to bottom,
+          #252d3a 0%,
+          #354252 12%,
+          #465568 28%,
+          #3d4c5e 45%,
+          #303d4e 65%,
+          #252f3e 85%,
+          #1c2532 100%
+        );
+      }
     }
   }
 }
