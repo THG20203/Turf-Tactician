@@ -3783,15 +3783,22 @@
       height: 11%;
       top: 7.5%;
       left: 79%;
-      background: linear-gradient(
-        to bottom,
-        #555555 0%,
-        #4b4b4b 15%,
-        #414141 35%,
-        #393939 60%,
-        #303030 85%,
-        #252525 100%
-      );
+      background:
+        repeating-linear-gradient(
+          90deg,
+          transparent 0rem 0.35rem,
+          rgba(180, 180, 180, 0.1) 0.35rem 0.38rem,
+          transparent 0.38rem 0.7rem
+        ),
+        linear-gradient(
+          to bottom,
+          #555555 0%,
+          #4b4b4b 15%,
+          #414141 35%,
+          #393939 60%,
+          #303030 85%,
+          #4e4d4d 100%
+        );
       clip-path: shape(
         from 0% 72%,
         line to 100% 0%,
@@ -3834,12 +3841,9 @@
       background: linear-gradient(
         to bottom,
         #626262 0%,
-        #595959 12%,
-        #505050 28%,
-        #494949 45%,
-        #424242 65%,
-        #383838 85%,
-        #303030 100%
+        #b3b3b3 28%,
+        #8b8a8a 45%,
+        #6c6c6c 100%
       );
     }
   }
