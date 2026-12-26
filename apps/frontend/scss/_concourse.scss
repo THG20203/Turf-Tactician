@@ -3024,3 +3024,19 @@
     }
   }
 }
+
+.concourse {
+  &__ceiling-horizontal-beam-side {
+    position: absolute;
+    width: 18%;
+    height: 2%;
+    top: 22%;
+    left: 10%;
+
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.3)
+    );
+  }
+}
