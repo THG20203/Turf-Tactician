@@ -688,7 +688,7 @@
    White -> maximum brightness
 
    Screen can lighten, but cannot darken.
-   
+
   Proper context: 
    By applying screen to ::after, this entire layer
    becomes a light-only layer, ideal for reflections,
@@ -935,42 +935,7 @@
       inset 0 1px 1px rgba(255, 255, 255, 0.08),
       inset 0 -2px 3px rgba(0, 0, 0, 0.3),
       0 2px 4px rgba(0, 0, 0, 0.2);
-
     overflow: hidden;
-
-    // narrow highlight to make it feel round
-    &::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        to right,
-        transparent 0%,
-        transparent 30%,
-        rgba(255, 255, 255, 0.12) 43%,
-        rgba(255, 255, 255, 0.22) 50%,
-        rgba(255, 255, 255, 0.1) 57%,
-        transparent 70%,
-        transparent 100%
-      );
-      pointer-events: none;
-    }
-
-    // subtle grime / texture so it isn't too clean
-    &::after {
-      content: "";
-      position: absolute;
-      background: repeating-linear-gradient(
-        to right,
-        rgba(255, 255, 255, 0.015) 0,
-        rgba(214, 214, 214, 0.015) 0.0625rem,
-        transparent 0.0625rem,
-        transparent 0.375rem
-      );
-      opacity: 0.35;
-      mix-blend-mode: screen;
-      pointer-events: none;
-    }
   }
 }
 
