@@ -596,6 +596,8 @@
 
       background:
         // Left darker wall patch
+        /* ellipse shaped then size dimensions (horizontal then vertical at distance from 
+        left then distance down then colour at center to 100% at outside */
         radial-gradient(
           ellipse 1.8% 85% at 24% 30%,
           rgba(255, 222, 142, 0.85) 0%,
