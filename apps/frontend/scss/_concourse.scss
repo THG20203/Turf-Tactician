@@ -660,6 +660,9 @@
 
       // Interrupt reflections so they resemble worn concrete
       // rather than smooth, perfectly reflective glass.
+
+      /* mask image like putting paper over top of something to hide it / bits of it. */
+
       /* mask-image: rule = 
       color with 100% opacity -> visible
       translucent -> 0.35 - show 35%
