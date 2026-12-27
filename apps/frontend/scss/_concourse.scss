@@ -527,12 +527,20 @@
       pointer-events: none;
 
       background:
+        /* ellipse shaped then size dimensions (horizontal then vertical at distance from 
+        left then distance down then colour at center to 100% at outside */
+        radial-gradient(
+          ellipse 5% 200% at 21% 30%,
+          rgba(0, 0, 0, 0.7) 0%,
+          rgba(11, 11, 11, 0.8) 55%,
+          transparent 100%
+        ),
         // Small imperfections
         radial-gradient(
-          ellipse at 13% 23%,
-          rgba(20, 18, 16, 0.25),
-          transparent 4%
-        ),
+            ellipse at 13% 23%,
+            rgba(20, 18, 16, 0.25),
+            transparent 4%
+          ),
         radial-gradient(
           ellipse at 27% 68%,
           rgba(190, 180, 165, 0.2),
@@ -595,24 +603,14 @@
       pointer-events: none;
 
       background:
-        // Left darker wall patch
-        /* ellipse shaped then size dimensions (horizontal then vertical at distance from 
-        left then distance down then colour at center to 100% at outside */
+        // Left warm light reflection
         radial-gradient(
-          ellipse 1.8% 85% at 24% 30%,
+          ellipse 1.8% 150% at 23.75% 30%,
           rgba(255, 222, 142, 0.85) 0%,
           rgba(239, 190, 106, 0.55) 20%,
           rgba(214, 164, 79, 0.2) 45%,
           transparent 100%
         ),
-        // Left warm light reflection
-        radial-gradient(
-            ellipse 1.8% 85% at 24% 30%,
-            rgba(255, 222, 142, 0.85) 0%,
-            rgba(239, 190, 106, 0.55) 20%,
-            rgba(214, 164, 79, 0.2) 45%,
-            transparent 100%
-          ),
         // Diffused surrounding amber reflection
         radial-gradient(
             ellipse 5% 95% at 24% 35%,
