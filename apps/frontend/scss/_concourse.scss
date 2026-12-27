@@ -797,6 +797,53 @@
 
       opacity: 0.55;
     }
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      background:
+    // Vertical concrete expansion joints
+        repeating-linear-gradient(
+          90deg,
+          transparent 0% 24.6%,
+          rgba(12, 12, 12, 0.25) 24.6% 24.8%,
+          rgba(180, 180, 180, 0.08) 24.8% 25%,
+          transparent 25% 33.33%
+        ),
+        // Subtle wear across the painted surface
+        radial-gradient(
+            ellipse at 75% 35%,
+            rgba(20, 20, 18, 0.15),
+            transparent 30%
+          ),
+        radial-gradient(
+          ellipse at 55% 70%,
+          rgba(180, 175, 155, 0.08),
+          transparent 25%
+        ),
+        // Warm overhead illumination
+        radial-gradient(
+            ellipse at 85% 10%,
+            rgba(255, 238, 192, 0.14),
+            transparent 60%
+          ),
+        // Shadows near the floor and entrance
+        linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent 40%),
+        linear-gradient(to right, rgba(0, 0, 0, 0.45), transparent 60%),
+        // Painted diagonal stadium graphics
+        linear-gradient(
+            110deg,
+            transparent 0% 62%,
+            rgba(137, 139, 43, 0.65) 62% 72%,
+            transparent 72% 75%,
+            rgba(137, 139, 43, 0.45) 75% 77%,
+            transparent 77% 100%
+          );
+
+      opacity: 0.85;
+    }
   }
 }
 
