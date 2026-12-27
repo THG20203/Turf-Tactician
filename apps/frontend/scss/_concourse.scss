@@ -936,6 +936,44 @@
       inset 0 -2px 3px rgba(0, 0, 0, 0.3),
       0 2px 4px rgba(0, 0, 0, 0.2);
     overflow: hidden;
+    isolation: isolate;
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      background: rgba(15, 15, 15, 0.55);
+
+      clip-path: polygon(
+        evenodd,
+        // Outer shape
+        0% 30.725%,
+        100% 1.35%,
+        100% 3.71%,
+        0% 32%,
+        0% 30.725%,
+
+        // Inner shape (cut out)
+        0.2% 30.786%,
+        99.8% 1.529%,
+        99.8% 3.647%,
+        0.2% 31.823%,
+        0.2% 30.786%
+      );
+    }
+  }
+}
+
+/* Lighting keyframes */
+@keyframes strut-light-pulse {
+  0%,
+  100% {
+    filter: brightness(0.92);
+  }
+
+  50% {
+    filter: brightness(1.5);
   }
 }
 
@@ -945,39 +983,51 @@
 /* Right-hand strut light */
 .concourse {
   &__strut-side-top-light--right {
-    /* Position relative to the main concourse */
     position: absolute;
-
-    /* Align with the right-hand strut */
     right: 0;
     top: 0;
-
-    /* Match the dimensions of the right-hand strut */
     width: 30%;
     height: 100%;
 
-    /* Warm, off-white light colour */
-    background-color: rgb(255, 245, 210);
+    // Dark outer casing
+    background: rgba(69, 69, 69, 0.8);
 
     clip-path: shape(
-      /* Start 62% across the box,
-         following the upper edge of the strut */
       from 62% 12.5%,
-
-      /* Draw diagonally upwards to the right edge */ line to 100% 1.35%,
-
-      /* Draw down to the bottom edge of the strut,
-         NOT the bottom of the concourse */
+      line to 100% 1.35%,
       line to 100% 3.71%,
-
-      /* Draw diagonally back towards the starting point */ line to 64% 14%,
-
-      /* Curve around the left-hand end of the light.
-         The control point creates a rounded edge. */
+      line to 64% 14%,
       curve to 62% 12.5% with 61% 13.5%,
-
-      /* Finish and seal the shape */ close
+      close
     );
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+
+      // Warm fluorescent lighting
+      background: linear-gradient(
+        to right,
+        #e8dbb5 0%,
+        #fff0c8 35%,
+        #fff5d2 65%,
+        #fff9e5 100%
+      );
+
+      // Smaller shape leaves the dark casing visible
+      clip-path: shape(
+        from 62.5% 12.58%,
+        line to 99.7% 1.66%,
+        line to 99.7% 3.57%,
+        line to 64.2% 13.72%,
+        curve to 62.5% 12.58% with 61.65% 13.25%,
+        close
+      );
+
+      animation: strut-light-pulse 1.5s ease-in-out infinite;
+    }
   }
 }
 
@@ -4064,6 +4114,12 @@
 
 @media (prefers-reduced-motion: reduce) {
   .light-fixture--front::before {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .concourse__strut-side-top-light--right::before {
     animation: none;
   }
 }
