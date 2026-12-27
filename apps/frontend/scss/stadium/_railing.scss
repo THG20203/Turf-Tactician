@@ -1,10 +1,56 @@
 .railing-left {
   &__top {
     height: 0.5%;
-    width: 15%;
-    background: red;
+    width: 8.75%;
+    background: linear-gradient(
+      to bottom,
+      rgba(48, 48, 48, 1) 0%,
+      rgba(104, 104, 104, 1) 20%,
+      rgba(133, 133, 133, 1) 35%,
+      rgba(89, 89, 89, 1) 55%,
+      rgba(56, 56, 56, 1) 80%,
+      rgba(36, 36, 36, 1) 100%
+    );
     top: 70%;
     left: 15%;
     position: absolute;
+    &--lower {
+      height: 0.25%;
+      width: 8.75%;
+      background: linear-gradient(
+        to bottom,
+        rgba(48, 48, 48, 1) 0%,
+        rgba(104, 104, 104, 1) 20%,
+        rgba(133, 133, 133, 1) 35%,
+        rgba(89, 89, 89, 1) 55%,
+        rgba(56, 56, 56, 1) 80%,
+        rgba(36, 36, 36, 1) 100%
+      );
+      top: 72%;
+      left: 15%;
+      position: absolute;
+    }
+  }
+}
+
+.railing-left {
+  &__end {
+    &--final {
+      height: 12.5%;
+      width: 0.2%;
+      background: linear-gradient(
+        to right,
+        rgba(48, 48, 48, 1) 0%,
+        rgba(104, 104, 104, 1) 20%,
+        rgba(133, 133, 133, 1) 35%,
+        rgba(89, 89, 89, 1) 55%,
+        rgba(56, 56, 56, 1) 80%,
+        rgba(36, 36, 36, 1) 100%
+      );
+      top: 70%;
+      left: 23.6%;
+      position: absolute;
+      border-top-right-radius: 0.2rem;
+    }
   }
 }
