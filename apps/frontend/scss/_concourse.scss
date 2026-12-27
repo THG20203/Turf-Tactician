@@ -681,7 +681,22 @@
         transparent 13%,
         black 15%
       );
+      /* mix-blend-mode: screen
 
+   Black -> no change to the underlying colour
+   Grey  -> lightens the underlying colour
+   White -> maximum brightness
+
+   Screen can lighten, but cannot darken.
+   
+  Proper context: 
+   By applying screen to ::after, this entire layer
+   becomes a light-only layer, ideal for reflections,
+   highlights and illumination.
+
+   Any black gradients on this layer cannot
+   darken the underlying surface.
+*/
       mix-blend-mode: screen;
       filter: blur(0.065rem);
       opacity: 0.85;
