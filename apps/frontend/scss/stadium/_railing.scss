@@ -90,8 +90,27 @@
 }
 
 .railing-middle {
+  &__start-to-middle {
+    height: 0.5%;
+    width: 1%;
+    background: linear-gradient(
+      to bottom,
+      rgba(48, 48, 48, 1) 0%,
+      rgba(104, 104, 104, 1) 20%,
+      rgba(133, 133, 133, 1) 35%,
+      rgba(89, 89, 89, 1) 55%,
+      rgba(56, 56, 56, 1) 80%,
+      rgba(36, 36, 36, 1) 100%
+    );
+    top: 70%;
+    left: 25.2%;
+    position: absolute;
+  }
+}
+
+.railing-middle {
   &__middle {
-    height: 12.2%;
+    height: 12.5%;
     width: 0.2%;
     background: linear-gradient(
       to right,
@@ -102,7 +121,7 @@
       rgba(56, 56, 56, 1) 80%,
       rgba(36, 36, 36, 1) 100%
     );
-    top: 70.3%;
+    top: 70%;
     left: 26%;
     position: absolute;
     border-top-left-radius: 0.2rem;
