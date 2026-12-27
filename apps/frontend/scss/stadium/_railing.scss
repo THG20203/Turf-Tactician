@@ -54,3 +54,19 @@
     }
   }
 }
+
+.railing-left {
+  &__vertical-repeat {
+    top: 70.5%;
+    left: 15%;
+    position: absolute;
+    height: 12%;
+    width: 8.75%;
+    background: repeating-linear-gradient(
+      to right,
+      transparent 0 0.5rem,
+      rgba(48, 48, 48, 1) 0.5rem 0.6rem,
+      transparent 0.6rem 1.1rem
+    );
+  }
+}
