@@ -1,16 +1,18 @@
 @media screen and (max-width: 800px) {
   .stadium {
-    display: none;
-    width: none;
-    opacity: 0;
+    position: relative;
+    height: 100dvh;
+    width: 100dvw;
+    overflow: hidden;
+    isolation: isolate;
   }
 }
 
 @media screen and (min-width: 801px) {
   .stadium {
     position: relative;
-    height: 100vh;
-    width: 100vw;
+    height: 100dvh;
+    width: 100dvw;
     overflow: hidden;
     isolation: isolate;
 
