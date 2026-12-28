@@ -125,6 +125,22 @@
 }
 
 .railing-middle {
+  &__vertical-repeat {
+    top: 70.5%;
+    left: 25.3%;
+    position: absolute;
+    height: 12%;
+    width: 1%;
+    background: repeating-linear-gradient(
+      to right,
+      transparent 0 0.5rem,
+      rgba(48, 48, 48, 1) 0.5rem 0.6rem,
+      transparent 0.6rem 1.1rem
+    );
+  }
+}
+
+.railing-middle {
   &__middle {
     height: 12.5%;
     width: 0.2%;
@@ -141,6 +157,56 @@
     left: 26%;
     position: absolute;
     border-top-left-radius: 0.2rem;
+  }
+}
+
+.railing-middle {
+  &__middle-to-end {
+    height: 0.4%;
+    width: 0.83%;
+    background: linear-gradient(
+      to bottom,
+      rgba(48, 48, 48, 1) 0%,
+      rgba(104, 104, 104, 1) 20%,
+      rgba(133, 133, 133, 1) 35%,
+      rgba(89, 89, 89, 1) 55%,
+      rgba(56, 56, 56, 1) 80%,
+      rgba(36, 36, 36, 1) 100%
+    );
+    top: 70.65%;
+    left: 26%;
+    position: absolute;
+    transform: rotate(50deg);
+    border-radius: 0.2rem;
+  }
+}
+
+.railing-middle {
+  &__middle-thin {
+    top: 71%;
+    left: 26.01%;
+    position: absolute;
+    height: 11.5%;
+    width: 1%;
+    background: linear-gradient(
+      to right,
+      transparent 0 0.5rem,
+      rgba(48, 48, 48, 1) 0.5rem 0.6rem,
+      transparent 0.6rem 1.1rem
+    );
+    &--two {
+      top: 71%;
+      left: 26.15%;
+      position: absolute;
+      height: 11.5%;
+      width: 1%;
+      background: linear-gradient(
+        to right,
+        transparent 0 0.5rem,
+        rgba(48, 48, 48, 1) 0.5rem 0.6rem,
+        transparent 0.6rem 1.1rem
+      );
+    }
   }
 }
 
