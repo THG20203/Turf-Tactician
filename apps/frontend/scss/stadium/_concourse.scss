@@ -2822,6 +2822,9 @@
     & span {
       font-size: clamp(0.875rem, 0.5rem + 0.75vw, 1.4rem);
     }
+    &--yellow-span {
+      color: rgb(14, 13, 13);
+    }
     &--black-span {
       color: rgb(216, 217, 207);
     }
