@@ -164,38 +164,36 @@
 
 .railing-middle {
   &__middle-to-end {
-    height: 0.4%;
-    width: 0.83%;
-    background: linear-gradient(
-      to bottom,
-      rgba(48, 48, 48, 1) 0%,
-      rgba(104, 104, 104, 1) 20%,
-      rgba(133, 133, 133, 1) 35%,
-      rgba(89, 89, 89, 1) 55%,
-      rgba(56, 56, 56, 1) 80%,
-      rgba(36, 36, 36, 1) 100%
-    );
-    top: 70.65%;
-    left: 26%;
     position: absolute;
-    transform: rotate(50deg);
-    border-radius: 0.2rem;
+    top: 70%;
+    left: 26.05%;
+    width: 0.63%;
+    height: 1.9%;
+
+    background: linear-gradient(
+      to right,
+      rgba(48, 48, 48, 1),
+      rgba(104, 104, 104, 1),
+      rgba(56, 56, 56, 1)
+    );
+
+    clip-path: polygon(0% 0%, 100% 79%, 100% 100%, 0% 21%);
+
     &--lower {
-      height: 0.25%;
-      width: 0.6%;
-      background: linear-gradient(
-        to bottom,
-        rgba(48, 48, 48, 1) 0%,
-        rgba(104, 104, 104, 1) 20%,
-        rgba(133, 133, 133, 1) 35%,
-        rgba(89, 89, 89, 1) 55%,
-        rgba(56, 56, 56, 1) 80%,
-        rgba(36, 36, 36, 1) 100%
-      );
-      top: 72.55%;
-      left: 26.05%;
       position: absolute;
-      transform: rotate(50deg);
+      top: 72%;
+      left: 26.05%;
+      width: 0.63%;
+      height: 1.75%;
+
+      background: linear-gradient(
+        to right,
+        rgba(48, 48, 48, 1),
+        rgba(104, 104, 104, 1),
+        rgba(56, 56, 56, 1)
+      );
+
+      clip-path: polygon(0% 0%, 100% 85.7%, 100% 100%, 0% 14.3%);
     }
   }
 }
