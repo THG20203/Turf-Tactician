@@ -1,3 +1,4 @@
+/* Railing Left code */
 .railing-left {
   &__top {
     height: 0.5%;
@@ -69,6 +70,7 @@
   }
 }
 
+/* Railing Middle code */
 .railing-middle {
   &__start {
     height: 12.5%;
@@ -228,7 +230,7 @@
 }
 
 .railing-middle {
-  &__end {
+  &__start {
     height: 11%;
     width: 0.17%;
     background: linear-gradient(
@@ -244,5 +246,77 @@
     left: 26.54%;
     position: absolute;
     border-top-left-radius: 0.2rem;
+  }
+}
+
+/* Railing Left code */
+.railing-left {
+  &__top {
+    height: 0.5%;
+    width: 8.75%;
+    background: linear-gradient(
+      to bottom,
+      rgba(48, 48, 48, 1) 0%,
+      rgba(104, 104, 104, 1) 20%,
+      rgba(133, 133, 133, 1) 35%,
+      rgba(89, 89, 89, 1) 55%,
+      rgba(56, 56, 56, 1) 80%,
+      rgba(36, 36, 36, 1) 100%
+    );
+    top: 70%;
+    left: 15%;
+    position: absolute;
+    &--lower {
+      height: 0.25%;
+      width: 8.75%;
+      background: linear-gradient(
+        to bottom,
+        rgba(48, 48, 48, 1) 0%,
+        rgba(104, 104, 104, 1) 20%,
+        rgba(133, 133, 133, 1) 35%,
+        rgba(89, 89, 89, 1) 55%,
+        rgba(56, 56, 56, 1) 80%,
+        rgba(36, 36, 36, 1) 100%
+      );
+      top: 72%;
+      left: 15%;
+      position: absolute;
+    }
+  }
+}
+
+.railing-left {
+  &__end {
+    height: 12.5%;
+    width: 0.2%;
+    background: linear-gradient(
+      to right,
+      rgba(48, 48, 48, 1) 0%,
+      rgba(104, 104, 104, 1) 20%,
+      rgba(133, 133, 133, 1) 35%,
+      rgba(89, 89, 89, 1) 55%,
+      rgba(56, 56, 56, 1) 80%,
+      rgba(36, 36, 36, 1) 100%
+    );
+    top: 70%;
+    left: 23.6%;
+    position: absolute;
+    border-top-right-radius: 0.2rem;
+  }
+}
+
+.railing-left {
+  &__vertical-repeat {
+    top: 70.5%;
+    left: 15%;
+    position: absolute;
+    height: 12%;
+    width: 8.75%;
+    background: repeating-linear-gradient(
+      to right,
+      transparent 0 0.5rem,
+      rgba(48, 48, 48, 1) 0.5rem 0.6rem,
+      transparent 0.6rem 1.1rem
+    );
   }
 }
