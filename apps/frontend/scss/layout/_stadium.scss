@@ -1,4 +1,13 @@
 /* Styles for stadium on mobile */
+.stadium-mobile {
+  &__buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    height: 100dvh;
+  }
+}
 
 /* Media queries */
 @media screen and (max-width: 800px) {
