@@ -1,17 +1,3 @@
-/* Styles for stadium on mobile */
-.stadium-mobile {
-  &__buttons {
-    display: flex;
-    flex-direction: column;
-    justify-content: end;
-    align-items: center;
-    height: 100dvh;
-    padding-bottom: 10dvh;
-    gap: 2dvh;
-  }
-}
-
-/* Media queries */
 @media screen and (max-width: 800px) {
   .stadium {
     display: none;
