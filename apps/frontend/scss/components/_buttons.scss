@@ -15,7 +15,10 @@
     font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.4rem);
     padding: clamp(1.2rem, 2.5vw, 2rem) clamp(2.4rem, 5vw, 4rem);
     display: flex;
+    justify-content: center;
     gap: 1rem;
+    /* Make buttons same width */
+    width: clamp(22rem, 65vw, 34rem);
     &:hover,
     &:focus-visible {
       filter: brightness(1.3);
