@@ -5,11 +5,16 @@ $color-text-muted: #a9aca3;
 
 // Backgrounds and surfaces
 $color-background: #0e0d0d;
-$color-surface: #191c1a;
-$color-surface-elevated: #242825;
+$color-panel: #191c1a;
+$color-panel-elevated: #242825;
 
-// Borders and dividers
-$color-border: #343a35;
+// Green
+$forest-green: #214c3b;
+$forest-green-muted: #182f26;
+
+// Accent
+$color-accent: #c5c900;
+$color-accent-muted: #838301;
 
 // Actions
 $gradient-action-primary: radial-gradient(rgb(216, 216, 5), rgb(131, 131, 1));
