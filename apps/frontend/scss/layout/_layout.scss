@@ -5,6 +5,6 @@
   max-width: $container-max-width;
   /* equivalent to margin-left: auto; margin-right: auto; */
   margin-inline: auto;
+  /* adding responsive padding either side of container */
   padding-inline: clamp(1rem, 3vw, 3rem);
-  box-sizing: border-box;
 }
