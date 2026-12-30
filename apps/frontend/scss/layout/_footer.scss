@@ -1,1 +1,10 @@
 @use "../base/variables" as *;
+
+.footer {
+  width: 100vw;
+  background: $color-background;
+  &__content {
+    width: 100%;
+    max-width: $container-max-width;
+  }
+}
