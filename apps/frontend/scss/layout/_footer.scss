@@ -77,7 +77,7 @@
       color: $color-text-light;
 
       .footer__icon {
-        transform: scale(1.02);
+        transform: scale(1.04);
       }
     }
   }
@@ -100,12 +100,14 @@
     font-size: clamp(1.2rem, 1.1rem + 0.15vw, 1.4rem);
     &--year {
       display: flex;
+      white-space: nowrap;
     }
   }
 }
 
 /* Media Queries */
 @media screen and (max-width: $breakpoint-tablet) {
+  /* Visual Section */
   .footer {
     &__visual-section {
       flex-direction: column;
@@ -121,6 +123,17 @@
         display: none;
         width: 0;
       }
+    }
+  }
+
+  /* Legal Content*/
+  .footer {
+    &__legal-content {
+      flex-direction: column;
+      align-items: start;
+      min-height: 0;
+      gap: 0.5rem;
+      padding: 1rem 0;
     }
   }
 }
