@@ -1,3 +1,3 @@
-import { initFooter } from "./components/footer.js";
+import { currentYear } from "./components/footer.js";
 
-initFooter();
+currentYear();
