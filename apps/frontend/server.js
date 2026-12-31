@@ -34,7 +34,7 @@ const server = app.listen(port, "127.0.0.1", () => {
       files: [
         path.join(__dirname, "views/**/*.ejs"),
         path.join(__dirname, "public/css/*.css"),
-        path.join(__dirname, "public/js/*.js"),
+        path.join(__dirname, "public/js/**/*.js"),
       ],
     });
   }
