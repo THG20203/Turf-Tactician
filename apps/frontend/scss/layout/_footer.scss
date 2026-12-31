@@ -119,6 +119,8 @@
         padding-right: 0;
       }
 
+      /* Has to be the class FOLLOWING one of the same class. So link 2 & 3, but not 
+      link 1 because no link immediately before it. */
       & + & {
         position: relative;
 
