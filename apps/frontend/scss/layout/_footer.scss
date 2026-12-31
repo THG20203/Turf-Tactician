@@ -88,6 +88,16 @@
   }
 }
 
+.footer {
+  &__legal-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 5rem;
+    background-color: $color-background;
+  }
+}
+
 /* Media Queries */
 @media screen and (max-width: $breakpoint-tablet) {
   .footer {
