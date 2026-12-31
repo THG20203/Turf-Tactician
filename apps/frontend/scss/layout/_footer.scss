@@ -88,6 +88,7 @@
   }
 }
 
+/* Legal Content Section */
 .footer {
   &__legal-content {
     display: flex;
@@ -101,6 +102,33 @@
     &--year {
       display: flex;
       white-space: nowrap;
+    }
+    &--links {
+      display: flex;
+      align-items: center;
+    }
+
+    &--link {
+      padding-inline: 1rem;
+
+      &:first-child {
+        padding-left: 0;
+      }
+
+      &:last-child {
+        padding-right: 0;
+      }
+
+      & + & {
+        border-left: 1px solid $color-text-muted--reduced;
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          text-decoration: underline;
+          text-underline-offset: 0.4rem;
+        }
+      }
     }
   }
 }
