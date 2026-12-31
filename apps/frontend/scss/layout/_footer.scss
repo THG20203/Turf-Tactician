@@ -11,17 +11,30 @@
   /* Top Visual Section */
   &__visual-section {
     display: flex;
-    align-items: start;
+    align-items: center;
     justify-content: space-between;
     min-height: 27rem;
     /* $color-background at the edges, center image vertically and horizontally / (forward 
     slash seperates background-position from background-size - (which is after)) */
     /* background-size section - auto width, 125% of image height, no-repeat */
-    background: $color-background url("/images/footer/floodlit-pitch.webp")
-      center / auto 125% no-repeat;
+    background:
+      radial-gradient(transparent, $color-background),
+      $color-background url("/images/footer/floodlit-pitch.webp") center / auto
+        125% no-repeat;
   }
   &__logo {
     width: 35rem;
+  }
+  &__social-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  &__social-section--icon-and-text {
+    display: flex;
+    align-items: center;
+    color: $color-text-muted;
+    gap: 1rem;
   }
   &__icon {
     width: 3.5rem;
