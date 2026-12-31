@@ -2,7 +2,6 @@
 $color-text-dark: #0e0d0d;
 $color-text-light: #d8d9cf;
 $color-text-muted: #a9aca3;
-$color-text-muted--redcued: #a9aca3;
 
 // Backgrounds and surfaces
 $color-background: #0e0d0d;
@@ -19,6 +18,7 @@ $color-accent-muted: #838301;
 
 // Reduced
 $color-accent-muted--reduced: rgba(131, 131, 1, 0.6);
+$color-text-muted--reduced: rgba(169, 172, 163, 0.6);
 
 // Actions
 $gradient-action-primary: radial-gradient(rgb(216, 216, 5), rgb(131, 131, 1));
