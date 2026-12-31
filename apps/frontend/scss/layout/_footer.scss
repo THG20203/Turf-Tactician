@@ -11,11 +11,11 @@
   /* Top Visual Section */
   &__visual-section {
     min-height: 27rem;
-    /* $color-background at the edges, center image vertically and horizontally / (forward 
+    /* #000 at the edges, center image vertically and horizontally / (forward 
     slash seperates background-position from background-size - (which is after)) */
     /* background-size section - auto width, 125% of image height, no-repeat */
-    background: $color-background url("/images/footer/floodlit-pitch.webp")
-      center / auto 125% no-repeat;
+    background: #000 url("/images/footer/floodlit-pitch.webp") center / auto
+      125% no-repeat;
   }
   &__logo {
     width: 35rem;
