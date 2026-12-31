@@ -120,7 +120,18 @@
       }
 
       & + & {
-        border-left: 1px solid $color-text-muted--reduced;
+        position: relative;
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 1px;
+          height: 0.9em;
+          background-color: $color-text-muted--reduced;
+        }
       }
 
       @media (hover: hover) and (pointer: fine) {
