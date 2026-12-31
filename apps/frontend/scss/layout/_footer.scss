@@ -10,6 +10,9 @@
   }
   /* Top Visual Section */
   &__visual-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     min-height: 27rem;
     /* #000 at the edges, center image vertically and horizontally / (forward 
     slash seperates background-position from background-size - (which is after)) */
