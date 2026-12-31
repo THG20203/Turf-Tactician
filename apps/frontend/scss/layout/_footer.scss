@@ -88,6 +88,17 @@
   }
 }
 
+/* Website Content */
+.footer {
+  &__website-content {
+    border-top: 1px solid $color-accent-muted--reduced;
+    min-height: 25rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5rem;
+  }
+}
+
 /* Legal Content Section */
 .footer {
   &__legal-content {
