@@ -89,3 +89,22 @@
 }
 
 /* Media Queries */
+@media screen and (max-width: $breakpoint-tablet) {
+  .footer {
+    &__visual-section {
+      flex-direction: column;
+      align-items: start;
+      justify-content: space-around;
+      background:
+        radial-gradient(transparent, $color-background 50%),
+        $color-background url("/images/footer/floodlit-pitch.webp") center /
+          auto 125% no-repeat;
+    }
+    &__social-section {
+      &::before {
+        display: none;
+        width: 0;
+      }
+    }
+  }
+}
