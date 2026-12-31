@@ -3,22 +3,22 @@
 .footer {
   width: 100vw;
   background: $color-background;
-  height: 20vh;
   &__content {
     width: 100%;
     max-width: $container-max-width;
+    margin-inline: auto;
   }
   /* Top Visual Section */
   &__visual-section {
     display: flex;
-    align-items: center;
+    align-items: start;
     justify-content: space-between;
     min-height: 27rem;
-    /* #000 at the edges, center image vertically and horizontally / (forward 
+    /* $color-background at the edges, center image vertically and horizontally / (forward 
     slash seperates background-position from background-size - (which is after)) */
     /* background-size section - auto width, 125% of image height, no-repeat */
-    background: #000 url("/images/footer/floodlit-pitch.webp") center / auto
-      125% no-repeat;
+    background: $color-background url("/images/footer/floodlit-pitch.webp")
+      center / auto 125% no-repeat;
   }
   &__logo {
     width: 35rem;
