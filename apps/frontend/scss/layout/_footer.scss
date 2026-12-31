@@ -96,6 +96,8 @@
     min-height: 5rem;
     background-color: $color-background;
     border-top: 1px solid $color-accent-muted--reduced;
+    color: $color-text-muted;
+    font-size: clamp(1.2rem, 1.1rem + 0.15vw, 1.4rem);
   }
 }
 
@@ -107,9 +109,9 @@
       align-items: start;
       justify-content: space-around;
       background:
-        radial-gradient(transparent, $color-background 40%),
-        $color-background url("/images/footer/floodlit-pitch.webp") center /
-          auto 125% no-repeat;
+        radial-gradient(transparent, $color-background 45%),
+        $color-background url("/images/footer/floodlit-pitch.webp") right
+          bottom / auto 125% no-repeat;
     }
     &__social-section {
       &::before {
