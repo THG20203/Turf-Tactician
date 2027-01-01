@@ -1,4 +1,5 @@
 @use "../base/variables" as *;
+@use "../base/typography" as *;
 
 /* Stadium Mobile Buttons */
 .stadium-mobile {
@@ -70,22 +71,74 @@
   &__buttons {
     display: flex;
     flex-direction: column;
-    gap: clamp(0.6rem, 0.9vw, 1.2rem);
+    gap: clamp(1rem, 1.4vw, 2rem);
+    max-width: max-content;
   }
 }
 
 .public {
   &__btn {
-    font-size: clamp(1.4rem, 1.28rem + 0.15vw, 1.6rem);
+    font-family: $font-primary;
+    font-size: clamp(1.5rem, 1.28rem + 0.375vw, 2rem);
     font-weight: 600;
     padding: clamp(0.8rem, 1vw, 1.2rem) clamp(1.2rem, 1.5vw, 2rem);
-    border-radius: 8px;
-    &--sign-in {
-      background: $gradient-action-primary;
+    border-radius: 4px;
+    text-align: center;
+    transition: filter 0.2s ease;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    &--login {
+      background: $color-accent;
+      border: 1px solid transparent;
+      color: $color-text-dark;
+      &::after {
+        content: "";
+        display: block;
+        width: clamp(1.2rem, 0.8rem + 1vw, 1.8rem);
+        transform: rotate(90deg);
+        aspect-ratio: 1;
+        flex-shrink: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21V3M4 11L12 3L20 11' fill='none' stroke='%230e0d0d' stroke-width='3' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E");
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
     }
 
     &--sign-up {
-      background: $gradient-action-secondary;
+      background: $color-background;
+      border: 1px solid $color-text-light;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      &::after {
+        content: "";
+        display: block;
+        width: clamp(1.2rem, 0.8rem + 1vw, 1.8rem);
+        transform: rotate(90deg);
+        aspect-ratio: 1;
+        flex-shrink: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21V3M4 11L12 3L20 11' fill='none' stroke='rgb(216, 217, 207)' stroke-width='3' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E");
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        filter: brightness(1.15);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid $color-accent;
+      outline-offset: 4px;
+    }
+
+    &:active {
+      filter: brightness(0.85);
     }
   }
 }
