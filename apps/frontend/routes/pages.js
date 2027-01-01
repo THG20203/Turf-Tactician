@@ -30,7 +30,7 @@ router.get("/register", (req, res) => {
 
 /* Legal Pages */
 router.get("/terms-conditions", (req, res) => {
-  res.render("pages/terms-conditions", {
+  res.render("pages/legal/terms-conditions", {
     title: "Terms & Conditions | Turf Tactician",
     description:
       "Read the Turf Tactician terms and conditions, including account responsibilities, game rules and acceptable use of the football management platform.",
@@ -39,10 +39,19 @@ router.get("/terms-conditions", (req, res) => {
 });
 
 router.get("/privacy-policy", (req, res) => {
-  res.render("pages/privacy-policy", {
+  res.render("pages/legal/privacy-policy", {
     title: "Privacy Policy | Turf Tactician",
     description:
       "Learn how Turf Tactician collects, uses and protects your personal information when using the football management game.",
+    robots: "index, follow",
+  });
+});
+
+router.get("/cookie-preferences", (req, res) => {
+  res.render("pages/legal/cookie-preferences", {
+    title: "Cookie Preferences | Turf Tactician",
+    description:
+      "Learn how Turf Tactician uses cookies, browser storage and similar technologies to support gameplay and manage your preferences.",
     robots: "index, follow",
   });
 });
