@@ -7,6 +7,7 @@
   margin-inline: auto;
   margin-block: clamp(2.4rem, 4vw, 5rem);
 
+  /* Article Section */
   &__article {
     max-width: 800px;
 
@@ -39,6 +40,8 @@
       }
     }
   }
+
+  /* Aside Section */
 }
 
 /* Media Queries */
