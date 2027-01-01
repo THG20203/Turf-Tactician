@@ -1,8 +1,8 @@
 export const navigationScroll = () => {
-  const navbar = document.getElementById("navbar");
+  const navbar = document.querySelector(".navbar");
 
   if (!navbar) return;
   window.addEventListener("scroll", () => {
-    navbar.classList.toggle(".navbar--scrolled", window.scrollY > 50);
+    navbar.classList.toggle("navbar--scrolled", window.scrollY > 50);
   });
 };
