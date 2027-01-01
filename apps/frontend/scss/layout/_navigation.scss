@@ -1,1 +1,18 @@
 @use "../base/variables" as *;
+
+.navbar {
+  width: 100%;
+  background: $color-background;
+  position: sticky;
+  top: 0;
+  &__content {
+    width: 100%;
+    max-width: $container-max-width;
+    margin-inline: auto;
+    color: $color-text-muted;
+  }
+  &__logo {
+    width: clamp(22rem, 30vw, 35rem);
+    max-width: 100%;
+  }
+}
