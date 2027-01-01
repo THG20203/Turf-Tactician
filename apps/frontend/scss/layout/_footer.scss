@@ -67,12 +67,6 @@
       }
     }
 
-    &:focus-visible {
-      color: $color-text-light;
-      outline: 2px solid $color-accent;
-      outline-offset: 4px;
-    }
-
     &:active {
       color: $color-text-light;
 
@@ -91,11 +85,39 @@
 /* Website Content */
 .footer {
   &__website-content {
-    border-top: 1px solid $color-accent-muted--reduced;
     min-height: 25rem;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 5rem;
+  }
+}
+
+.footer {
+  &__column {
+    margin-top: 1rem;
+    border-top: 1px solid $color-text-muted--reduced;
+    & ul,
+    li {
+      color: $color-text-muted;
+      font-size: clamp(1.3rem, 1.2rem + 0.15vw, 1.5rem);
+      list-style: none;
+      &:active {
+        color: $color-text-light;
+      }
+    }
+    & ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    & li {
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          text-decoration: underline;
+          text-underline-offset: 0.4rem;
+        }
+      }
+    }
   }
 }
 
