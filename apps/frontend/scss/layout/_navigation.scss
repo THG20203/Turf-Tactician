@@ -1,6 +1,7 @@
 @use "../base/variables" as *;
 @use "../base/typography" as *;
 
+/* Desktop Navigation */
 .navbar {
   width: 100%;
   background: $color-background;
@@ -67,6 +68,8 @@
     }
   }
 }
+
+/* Mobile Navigation */
 
 /* Media queries */
 @media screen and (max-width: $breakpoint-wide) {
