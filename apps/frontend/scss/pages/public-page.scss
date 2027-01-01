@@ -1,7 +1,7 @@
 @use "../base/typography" as *;
 @use "../base/variables" as *;
 
-.terms-conditions {
+.public-page {
   width: 100%;
   max-width: $container-max-width;
   margin-inline: auto;
@@ -12,7 +12,7 @@
 
 /* Media Queries */
 @media screen and (max-width: $breakpoint-wide) {
-  .terms-conditions {
+  .public-page {
     padding-inline: 3rem;
   }
 }
