@@ -5,6 +5,12 @@
   background: $color-background;
   position: sticky;
   top: 0;
+  z-index: 100;
+  padding-block: clamp(2rem, 2.5vw, 3.2rem);
+  transition: padding 0.25s ease;
+  &--scrolled {
+    padding-block: clamp(0.8rem, 1vw, 1.2rem);
+  }
   &__content {
     width: 100%;
     max-width: $container-max-width;
