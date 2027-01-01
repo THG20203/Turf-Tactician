@@ -1,3 +1,4 @@
+/* Stadium Mobile Buttons */
 .stadium-mobile {
   &__buttons {
     display: flex;
@@ -58,6 +59,22 @@
         background-position: center;
         background-repeat: no-repeat;
       }
+    }
+  }
+}
+
+/* Public Buttons */
+.public {
+  &__buttons {
+  }
+}
+
+.public {
+  &__btn {
+    &--sign-in {
+    }
+
+    &--sign-up {
     }
   }
 }
