@@ -1,3 +1,5 @@
+@use "../base/variables" as *;
+
 /* Stadium Mobile Buttons */
 .stadium-mobile {
   &__buttons {
@@ -28,9 +30,9 @@
       filter: brightness(0.85);
     }
     &--yellow {
-      background: radial-gradient(rgb(216, 216, 5), rgb(131, 131, 1));
-      border: 1px solid rgb(14, 13, 13);
-      color: rgb(14, 13, 13);
+      background: $gradient-action-primary;
+      border: 1px solid $color-text-dark;
+      color: $color-text-dark;
       &::after {
         content: "";
         display: block;
@@ -44,9 +46,9 @@
       }
     }
     &--black {
-      border: 1px solid rgb(216, 217, 207);
-      color: rgb(216, 217, 207);
-      background: radial-gradient(rgb(50, 47, 47), rgb(14, 13, 13));
+      border: 1px solid $color-text-light;
+      color: $color-text-light;
+      background: $gradient-action-secondary;
       &::after {
         content: "";
         display: block;
@@ -74,10 +76,16 @@
 
 .public {
   &__btn {
+    font-size: clamp(1.4rem, 1.28rem + 0.15vw, 1.6rem);
+    font-weight: 600;
+    padding: clamp(0.8rem, 1vw, 1.2rem) clamp(1.2rem, 1.5vw, 2rem);
+    border-radius: 8px;
     &--sign-in {
+      background: $gradient-action-primary;
     }
 
     &--sign-up {
+      background: $gradient-action-secondary;
     }
   }
 }
