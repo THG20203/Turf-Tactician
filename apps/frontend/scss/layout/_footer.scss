@@ -1,4 +1,9 @@
 @use "../base/variables" as *;
+@use "../base/typography" as *;
+
+.footer-heading {
+  font-family: $font-primary;
+}
 
 .footer {
   width: 100%;
