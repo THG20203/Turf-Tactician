@@ -31,7 +31,8 @@
   }
 
   &__logo {
-    width: 35rem;
+    width: clamp(22rem, 30vw, 35rem);
+    max-width: 100%;
   }
 
   /* Social section */
@@ -228,6 +229,12 @@
 }
 
 @media screen and (max-width: $breakpoint-tablet) {
+  .footer {
+    &__content {
+      padding-inline: 1.6rem;
+    }
+  }
+
   /* Visual Section */
   .footer {
     &__visual-section {

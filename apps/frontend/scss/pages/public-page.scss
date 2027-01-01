@@ -45,6 +45,19 @@
   }
 
   /* Aside Section */
+  &__aside {
+    position: sticky;
+    height: 70dvh;
+    width: 100%;
+    overflow: hidden;
+    background:
+      radial-gradient(rgba(0, 0, 0, 0.02) 0%, rgba(0, 0, 0, 0.8) 100%),
+      url("/images/stadium/stadium-mobile.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: $color-text-light;
+  }
 }
 
 /* Media Queries */
@@ -54,8 +67,14 @@
   }
 }
 
-@media screen and (max-width: $breakpoint-desktop) {
+@media screen and (max-width: $breakpoint-laptop) {
   .public-page {
     flex-direction: column;
+  }
+}
+
+@media screen and (max-width: $breakpoint-tablet) {
+  .public-page {
+    padding-inline: 1.6rem;
   }
 }
