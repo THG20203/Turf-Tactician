@@ -1,7 +1,7 @@
-const year = document.getElementById("current-year");
-
 export const currentYear = () => {
+  const year = document.getElementById("current-year");
+
   if (!year) return;
-  const currentYear = new Date().getFullYear();
-  year.textContent = String(currentYear);
+
+  year.textContent = String(new Date().getFullYear());
 };
