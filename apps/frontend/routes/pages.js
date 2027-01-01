@@ -28,11 +28,21 @@ router.get("/register", (req, res) => {
   });
 });
 
+/* Legal Pages */
 router.get("/terms-conditions", (req, res) => {
   res.render("pages/terms-conditions", {
     title: "Terms & Conditions | Turf Tactician",
     description:
       "Read the Turf Tactician terms and conditions, including account responsibilities, game rules and acceptable use of the football management platform.",
+    robots: "index, follow",
+  });
+});
+
+router.get("/privacy-policy", (req, res) => {
+  res.render("pages/privacy-policy", {
+    title: "Privacy Policy | Turf Tactician",
+    description:
+      "Learn how Turf Tactician collects, uses and protects your personal information when using the football management game.",
     robots: "index, follow",
   });
 });
