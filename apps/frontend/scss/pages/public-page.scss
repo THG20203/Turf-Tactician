@@ -6,19 +6,36 @@
   max-width: $container-max-width;
   margin-inline: auto;
   margin-block: clamp(2.4rem, 4vw, 5rem);
+
   &__article {
     max-width: 800px;
+
     & ul,
-    ol {
+    & ol {
       margin-inline: 1.6rem;
     }
-    address {
+
+    & address {
       font-style: normal;
     }
-    a {
-      &:hover {
-        text-decoration: underline;
-        text-underline-offset: 0.4rem;
+
+    & a {
+      transition: color 0.2s ease;
+
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          text-decoration: underline;
+          text-underline-offset: 0.4rem;
+        }
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-accent-muted;
+        outline-offset: 4px;
+      }
+
+      &:active {
+        color: $color-accent-muted;
       }
     }
   }
