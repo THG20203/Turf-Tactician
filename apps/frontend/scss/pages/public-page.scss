@@ -5,8 +5,13 @@
   width: 100%;
   max-width: $container-max-width;
   margin-inline: auto;
+  margin-block: clamp(2.4rem, 4vw, 5rem);
   &__article {
     max-width: 800px;
+    & ul,
+    ol {
+      margin-inline: 1.6rem;
+    }
   }
 }
 
