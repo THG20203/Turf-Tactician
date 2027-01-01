@@ -94,7 +94,7 @@
 
 .footer {
   &__column {
-    margin: 1rem 0 3rem;
+    margin: 3rem 0 1rem;
     border-top: 1px solid $color-text-muted--reduced;
     & h2 {
       padding: 1rem 0;
@@ -209,6 +209,7 @@
   .footer {
     &__website-content {
       grid-template-columns: repeat(2, 1fr);
+      margin: 1rem 0 3rem;
     }
   }
 
