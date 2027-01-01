@@ -72,9 +72,6 @@
 @media screen and (max-width: $breakpoint-wide) {
   .navbar {
     padding-inline: 3rem;
-    &__menu {
-      gap: 1rem;
-    }
     &__buttons {
       display: none;
       width: 0;
