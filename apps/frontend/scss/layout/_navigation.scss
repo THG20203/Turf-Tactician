@@ -68,11 +68,19 @@
 @media screen and (max-width: $breakpoint-wide) {
   .navbar {
     padding-inline: 3rem;
+    &__menu {
+      gap: 1rem;
+    }
   }
 }
 
 @media screen and (max-width: $breakpoint-tablet) {
   .navbar {
     padding-inline: 1.6rem;
+    &__menu {
+      display: none;
+      width: 0;
+      opacity: 0;
+    }
   }
 }
