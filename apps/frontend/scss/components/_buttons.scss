@@ -66,6 +66,9 @@
 /* Public Buttons */
 .public {
   &__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.6rem, 0.9vw, 1.2rem);
   }
 }
 
