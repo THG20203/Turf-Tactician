@@ -31,6 +31,17 @@
     color: $color-text-muted;
     font-size: clamp(1.5rem, 1.28rem + 0.375vw, 2rem);
     font-family: $font-primary;
+    &--heading {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      svg {
+        transition: transform ease 0.8s;
+      }
+      &:hover svg {
+        transform: rotate(180deg);
+      }
+    }
   }
 }
 
