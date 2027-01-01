@@ -28,4 +28,13 @@ router.get("/register", (req, res) => {
   });
 });
 
+router.get("/terms-conditions", (req, res) => {
+  res.render("pages/terms-conditions", {
+    title: "Terms & Conditions | Turf Tactician",
+    description:
+      "Read the Turf Tactician terms and conditions, including account responsibilities, game rules and acceptable use of the football management platform.",
+    robots: "index, follow",
+  });
+});
+
 module.exports = router;
