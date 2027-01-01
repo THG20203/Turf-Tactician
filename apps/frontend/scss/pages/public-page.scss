@@ -12,6 +12,15 @@
     ol {
       margin-inline: 1.6rem;
     }
+    address {
+      font-style: normal;
+    }
+    a {
+      &:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.4rem;
+      }
+    }
   }
 }
 

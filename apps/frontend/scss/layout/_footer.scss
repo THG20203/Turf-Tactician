@@ -72,6 +72,11 @@
       }
     }
 
+    &:focus-visible {
+      outline: 2px solid $color-accent;
+      outline-offset: 4px;
+    }
+
     &:active {
       color: $color-text-light;
 
@@ -101,31 +106,43 @@
   &__column {
     margin: 3rem 0 1rem;
     border-top: 1px solid $color-text-muted--reduced;
+
     & h2 {
       padding: 1rem 0;
       color: $color-text-light;
       font-weight: 300;
     }
+
     & ul,
-    li {
+    & li {
       color: $color-text-muted;
       font-size: clamp(1.3rem, 1.2rem + 0.15vw, 1.5rem);
       list-style: none;
-      &:active {
-        color: $color-text-light;
-      }
     }
+
     & ul {
       display: flex;
       flex-direction: column;
       gap: 0.5rem;
     }
-    & li {
+
+    & a {
+      transition: color 0.2s ease;
+
       @media (hover: hover) and (pointer: fine) {
         &:hover {
           text-decoration: underline;
           text-underline-offset: 0.4rem;
         }
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-accent;
+        outline-offset: 4px;
+      }
+
+      &:active {
+        color: $color-text-light;
       }
     }
   }
@@ -142,10 +159,12 @@
     border-top: 1px solid $color-accent-muted--reduced;
     color: $color-text-muted;
     font-size: clamp(1.2rem, 1.1rem + 0.15vw, 1.4rem);
+
     &--year {
       display: flex;
       white-space: nowrap;
     }
+
     &--links {
       display: flex;
       align-items: center;
@@ -153,6 +172,7 @@
 
     &--link {
       padding-inline: 1rem;
+      transition: color 0.2s ease;
 
       &:first-child {
         padding-left: 0;
@@ -162,8 +182,8 @@
         padding-right: 0;
       }
 
-      /* Has to be the class FOLLOWING one of the same class. So link 2 & 3, but not 
-      link 1 because no link immediately before it. */
+      /* Targets an element immediately following another element
+         with the same class. Matches links 2 and 3, but not link 1. */
       & + & {
         position: relative;
 
@@ -184,6 +204,15 @@
           text-decoration: underline;
           text-underline-offset: 0.4rem;
         }
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-accent;
+        outline-offset: 4px;
+      }
+
+      &:active {
+        color: $color-text-light;
       }
     }
   }
@@ -210,10 +239,10 @@
         $color-background url("/images/footer/floodlit-pitch.webp") right
           bottom / auto 125% no-repeat;
     }
+
     &__social-section {
       &::before {
         display: none;
-        width: 0;
       }
     }
   }
@@ -226,7 +255,7 @@
     }
   }
 
-  /* Legal Content*/
+  /* Legal Content */
   .footer {
     &__legal-content {
       flex-direction: column;
