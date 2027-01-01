@@ -47,18 +47,31 @@
 
   /* Aside Section */
   &__aside {
-    top: 3.2rem;
+    top: 5rem;
     position: sticky;
-    height: clamp(35rem, 55dvh, 55rem);
+    height: clamp(38rem, 60dvh, 60rem);
     width: 100%;
     overflow: hidden;
     background:
-      radial-gradient(rgba(0, 0, 0, 0.02) 0%, rgba(0, 0, 0, 0.9) 100%),
+      linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.02) 0%,
+        rgba(0, 0, 0, 0.9) 100%
+      ),
+      radial-gradient(rgba(0, 0, 0, 0.02) 0%, rgba(0, 0, 0, 0.6) 100%),
       url("/images/stadium/stadium-mobile.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     color: $color-text-light;
+    padding: clamp(2rem, 3vw, 4rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+    & h2 {
+      margin-top: 0;
+    }
   }
 }
 
@@ -76,6 +89,7 @@
     &__aside {
       top: 0;
       position: relative;
+      height: clamp(28rem, 40dvh, 38rem);
     }
   }
 }
