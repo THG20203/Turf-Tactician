@@ -6,9 +6,12 @@
   max-width: $container-max-width;
   margin-inline: auto;
   margin-block: clamp(2.4rem, 4vw, 5rem);
+  display: flex;
+  gap: clamp(3.2rem, 10%, 15rem);
 
   /* Article Section */
   &__article {
+    width: 100%;
     max-width: 800px;
 
     & ul,
@@ -48,5 +51,11 @@
 @media screen and (max-width: $breakpoint-wide) {
   .public-page {
     padding-inline: 3rem;
+  }
+}
+
+@media screen and (max-width: $breakpoint-desktop) {
+  .public-page {
+    flex-direction: column;
   }
 }
