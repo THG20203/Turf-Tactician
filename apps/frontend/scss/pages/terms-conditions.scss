@@ -1,0 +1,18 @@
+@use "../base/typography" as *;
+@use "../base/variables" as *;
+
+.terms-conditions {
+  width: 100%;
+  max-width: $container-max-width;
+  margin-inline: auto;
+  &__article {
+    max-width: 825px;
+  }
+}
+
+/* Media Queries */
+@media screen and (max-width: $breakpoint-wide) {
+  .terms-conditions {
+    padding-inline: 3rem;
+  }
+}

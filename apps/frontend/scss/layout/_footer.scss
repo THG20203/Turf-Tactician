@@ -185,6 +185,14 @@
 }
 
 /* Media Queries */
+@media screen and (max-width: $breakpoint-wide) {
+  .footer {
+    &__content {
+      padding-inline: 3rem;
+    }
+  }
+}
+
 @media screen and (max-width: $breakpoint-tablet) {
   /* Visual Section */
   .footer {
