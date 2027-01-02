@@ -129,10 +129,8 @@
 @media screen and (max-width: $breakpoint-wide) {
   .navbar {
     padding-inline: 3rem;
-    &__buttons {
+    &__menu {
       display: none;
-      width: 0;
-      opacity: 0;
     }
   }
 }
@@ -140,9 +138,6 @@
 @media screen and (max-width: $breakpoint-tablet) {
   .navbar {
     padding-inline: 1.6rem;
-    &__menu {
-      display: none;
-    }
   }
   .mobile-nav {
     display: flex;
