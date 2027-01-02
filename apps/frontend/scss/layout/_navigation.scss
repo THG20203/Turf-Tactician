@@ -1,6 +1,15 @@
 @use "../base/variables" as *;
 @use "../base/typography" as *;
 
+/* Navbar Section (so mid screen sizes) */
+.navbar {
+  &__section {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+}
+
 /* Desktop Navigation */
 .navbar {
   width: 100%;
@@ -85,7 +94,7 @@
       width: 100%;
       height: 100%;
       top: -400%;
-      background: $color-text-light;
+      background: $color-text-muted;
       left: 0;
     }
     &:after {
@@ -133,14 +142,17 @@
       display: none;
     }
   }
+  .mobile-nav {
+    display: flex;
+    flex-direction: row-reverse;
+  }
 }
 
 @media screen and (max-width: $breakpoint-tablet) {
   .navbar {
     padding-inline: 1.6rem;
-  }
-  .mobile-nav {
-    display: flex;
-    flex-direction: row-reverse;
+    &__buttons {
+      display: none;
+    }
   }
 }

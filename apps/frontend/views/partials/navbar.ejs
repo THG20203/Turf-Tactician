@@ -8,194 +8,197 @@
       />
     </a>
 
-    <!-- Desktop Navigation & Buttons -->
-    <div class="navbar__menu-and-buttons">
-      <nav class="navbar__menu" aria-label="Main navigation">
-        <button
-          class="navbar__menu--heading"
-          type="button"
-          aria-expanded="false"
-        >
-          The game
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6" />
-          </svg>
-        </button>
-
-        <button
-          class="navbar__menu--heading"
-          type="button"
-          aria-expanded="false"
-        >
-          Manager resources
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6" />
-          </svg>
-        </button>
-
-        <button
-          class="navbar__menu--heading"
-          type="button"
-          aria-expanded="false"
-        >
-          Support
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6" />
-          </svg>
-        </button>
-
-        <button
-          class="navbar__menu--heading"
-          type="button"
-          aria-expanded="false"
-        >
-          Development
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="m6 9 6 6 6-6" />
-          </svg>
-        </button>
-      </nav>
-
-      <div class="navbar__buttons">
-        <a class="navbar__btn navbar__btn--sign-up" href="/register">
-          Begin your career
-        </a>
-
-        <a class="navbar__btn navbar__btn--login" href="/login">
-          Return to the dugout
-        </a>
-      </div>
-    </div>
-
-    <!-- Mobile Navigation -->
-    <nav class="mobile-nav" aria-label="Mobile navigation">
-      <!-- Mobile Nav Button -->
-      <button
-        class="mobile-nav__button"
-        type="button"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="mobile-nav"
-      >
-        <!-- Hamburger icon -->
-        Test
-      </button>
-
-      <!-- Mobile Nav Menu -->
-      <!-- Mobile nav Menu had hidden attribute on it -->
-      <div class="mobile-nav__menu" id="mobile-nav">
-        <div class="mobile-nav__item">
+    <!-- Navbar Section (For mid size viewports) -->
+    <div class="navbar__section">
+      <!-- Desktop Navigation & Buttons -->
+      <div class="navbar__menu-and-buttons">
+        <nav class="navbar__menu" aria-label="Main navigation">
           <button
+            class="navbar__menu--heading"
             type="button"
             aria-expanded="false"
-            aria-controls="mobile-game"
           >
             The game
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
           </button>
 
-          <ul class="mobile-nav__submenu" id="mobile-game" hidden>
-            <li><a href="/game-overview">Game overview</a></li>
-            <li>
-              <a href="/leagues-and-competitions">Leagues and competitions</a>
-            </li>
-            <li><a href="/match-engine">Match engine</a></li>
-            <li><a href="/club-management">Club management</a></li>
-          </ul>
-        </div>
-
-        <div class="mobile-nav__item">
           <button
+            class="navbar__menu--heading"
             type="button"
             aria-expanded="false"
-            aria-controls="mobile-resources"
           >
             Manager resources
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
           </button>
 
-          <ul class="mobile-nav__submenu" id="mobile-resources" hidden>
-            <li><a href="/getting-started">Getting started</a></li>
-            <li><a href="/managers-handbook">Manager's handbook</a></li>
-            <li><a href="/tactics-and-training">Tactics and training</a></li>
-            <li>
-              <a href="/scouting-and-transfers">Scouting and transfers</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="mobile-nav__item">
           <button
+            class="navbar__menu--heading"
             type="button"
             aria-expanded="false"
-            aria-controls="mobile-support"
           >
             Support
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
           </button>
 
-          <ul class="mobile-nav__submenu" id="mobile-support" hidden>
-            <li><a href="/help-centre">Help centre</a></li>
-            <li><a href="/faq">Frequently asked questions</a></li>
-          </ul>
-        </div>
-
-        <div class="mobile-nav__item">
           <button
+            class="navbar__menu--heading"
             type="button"
             aria-expanded="false"
-            aria-controls="mobile-development"
           >
             Development
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
           </button>
+        </nav>
 
-          <ul class="mobile-nav__submenu" id="mobile-development" hidden>
-            <li><a href="/roadmap">Development roadmap</a></li>
-            <li><a href="/game-updates">Game updates</a></li>
-          </ul>
+        <div class="navbar__buttons">
+          <a class="navbar__btn navbar__btn--sign-up" href="/register">
+            Begin your career
+          </a>
+
+          <a class="navbar__btn navbar__btn--login" href="/login">
+            Return to the dugout
+          </a>
         </div>
       </div>
-    </nav>
+
+      <!-- Mobile Navigation -->
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <!-- Mobile Nav Button -->
+        <button
+          class="mobile-nav__button"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <!-- Hamburger icon -->
+          Test
+        </button>
+
+        <!-- Mobile Nav Menu -->
+        <!-- Mobile nav Menu had hidden attribute on it -->
+        <div class="mobile-nav__menu" id="mobile-nav" hidden>
+          <div class="mobile-nav__item">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-game"
+            >
+              The game
+            </button>
+
+            <ul class="mobile-nav__submenu" id="mobile-game" hidden>
+              <li><a href="/game-overview">Game overview</a></li>
+              <li>
+                <a href="/leagues-and-competitions">Leagues and competitions</a>
+              </li>
+              <li><a href="/match-engine">Match engine</a></li>
+              <li><a href="/club-management">Club management</a></li>
+            </ul>
+          </div>
+
+          <div class="mobile-nav__item">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-resources"
+            >
+              Manager resources
+            </button>
+
+            <ul class="mobile-nav__submenu" id="mobile-resources" hidden>
+              <li><a href="/getting-started">Getting started</a></li>
+              <li><a href="/managers-handbook">Manager's handbook</a></li>
+              <li><a href="/tactics-and-training">Tactics and training</a></li>
+              <li>
+                <a href="/scouting-and-transfers">Scouting and transfers</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mobile-nav__item">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-support"
+            >
+              Support
+            </button>
+
+            <ul class="mobile-nav__submenu" id="mobile-support" hidden>
+              <li><a href="/help-centre">Help centre</a></li>
+              <li><a href="/faq">Frequently asked questions</a></li>
+            </ul>
+          </div>
+
+          <div class="mobile-nav__item">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-development"
+            >
+              Development
+            </button>
+
+            <ul class="mobile-nav__submenu" id="mobile-development" hidden>
+              <li><a href="/roadmap">Development roadmap</a></li>
+              <li><a href="/game-updates">Game updates</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
   </div>
 </header>
