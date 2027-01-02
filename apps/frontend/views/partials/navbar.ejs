@@ -4,14 +4,20 @@
       <img
         class="navbar__logo"
         src="/images/logo/turf-tactician-logo.svg"
-        alt="Turf Tactician Logo"
+        alt="Turf Tactician home"
       />
     </a>
+
     <!-- Desktop Navigation & Buttons -->
     <div class="navbar__menu-and-buttons">
       <nav class="navbar__menu" aria-label="Main navigation">
-        <button class="navbar__menu--heading" href="#">
-          The game<svg
+        <button
+          class="navbar__menu--heading"
+          type="button"
+          aria-expanded="false"
+        >
+          The game
+          <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
             height="16"
@@ -26,8 +32,14 @@
             <path d="m6 9 6 6 6-6" />
           </svg>
         </button>
-        <button class="navbar__menu--heading" href="#">
-          Manager resources<svg
+
+        <button
+          class="navbar__menu--heading"
+          type="button"
+          aria-expanded="false"
+        >
+          Manager resources
+          <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
             height="16"
@@ -42,8 +54,14 @@
             <path d="m6 9 6 6 6-6" />
           </svg>
         </button>
-        <button class="navbar__menu--heading" href="#">
-          Support<svg
+
+        <button
+          class="navbar__menu--heading"
+          type="button"
+          aria-expanded="false"
+        >
+          Support
+          <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
             height="16"
@@ -58,8 +76,14 @@
             <path d="m6 9 6 6 6-6" />
           </svg>
         </button>
-        <button class="navbar__menu--heading" href="#">
-          Development<svg
+
+        <button
+          class="navbar__menu--heading"
+          type="button"
+          aria-expanded="false"
+        >
+          Development
+          <svg
             xmlns="http://www.w3.org/2000/svg"
             width="16"
             height="16"
@@ -75,9 +99,15 @@
           </svg>
         </button>
       </nav>
+
       <div class="navbar__buttons">
-        <a class="navbar__btn navbar__btn--sign-up">Begin your career</a>
-        <a class="navbar__btn navbar__btn--login">Return to dugout</a>
+        <a class="navbar__btn navbar__btn--sign-up" href="/register">
+          Begin your career
+        </a>
+
+        <a class="navbar__btn navbar__btn--login" href="/login">
+          Return to the dugout
+        </a>
       </div>
     </div>
 
@@ -93,8 +123,9 @@
       >
         <!-- Hamburger icon -->
       </button>
+
       <!-- Mobile Nav Menu -->
-      <div class="mobile-nav__menu">
+      <div class="mobile-nav__menu" id="mobile-nav" hidden>
         <div class="mobile-nav__item">
           <button
             type="button"
